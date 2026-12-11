@@ -16,12 +16,12 @@ type SeqDef = { id: string; name: string; len: number; C: React.FC; vo: [number,
 export const SEQS3: SeqDef[] = [
   { id: "01", name: "01 hook", len: S1_LEN, C: Seq01, vo: [[1, L1]], sfx: S1_SFX, amb: ["es/forest_night", 0.4] },
   { id: "02", name: "02 decision", len: S2_LEN, C: Seq02, vo: [[2, L2], [3, L3]], sfx: S2_SFX, amb: ["es/forest_night", 0.5] },
-  { id: "03", name: "03 transformation", len: S3_LEN, C: Seq03, vo: [[4, L4]], sfx: S3_SFX, amb: ["sfx/wind_loop", 0.3] },
+  { id: "03", name: "03 transformation", len: S3_LEN, C: Seq03, vo: [[4, L4]], sfx: S3_SFX, amb: ["es/es2_wind_grass", 0.3] },
   { id: "04", name: "04 Muzan's command", len: S4_LEN, C: Seq04, vo: [[5, L5], [6, L6]], sfx: S4_SFX, amb: ["sfx/room_loop", 0.35] },
   { id: "05", name: "05 betrayal", len: S5_LEN, C: Seq05, vo: [[7, L7], [8, L8]], sfx: S5_SFX, amb: ["es/forest_night", 0.45] },
-  { id: "06", name: "06 rematch", len: S6_LEN, C: Seq06, vo: [[9, L9], [11, L11]], sfx: S6_SFX, amb: ["es/forest_night", 0.4] },
-  { id: "07", name: "07 price of power", len: S7_LEN, C: Seq07, vo: [[12, L12]], sfx: S7_SFX, amb: ["sfx/wind_loop", 0.3] },
-  { id: "08", name: "08 final twist", len: S8_LEN, C: Seq08, vo: [[13, L13], [14, L14], [15, L15]], sfx: S8_SFX, amb: ["sfx/forest_loop", 0.35] },
+  { id: "06", name: "06 rematch", len: S6_LEN, C: Seq06, vo: [[9, L9], [11, L11]], sfx: S6_SFX, amb: ["es/forest_night", 0.3] },
+  { id: "07", name: "07 price of power", len: S7_LEN, C: Seq07, vo: [[12, L12]], sfx: S7_SFX, amb: ["es/es2_dawn", 0.4] },
+  { id: "08", name: "08 final twist", len: S8_LEN, C: Seq08, vo: [[13, L13], [14, L14], [15, L15]], sfx: S8_SFX, amb: ["es/es2_dawn", 0.3] },
 ];
 
 // music beds on the episode clock (beats): file, start, end, offset into the file (s), level
@@ -32,15 +32,22 @@ const beatOf = (id: string) => {
   return i < 0 ? 0 : seqStart(SEQS3, i);
 };
 const total = SEQS3.reduce((a, s) => a + s.len, 0);
+// one Epidemic track per scene, cut to the scene (public/es/m_sN.wav starts
+// PRE beats before the scene); neighbours overlap by ~1 s and crossfade.
+const PRE = 15;
+const BED_VOL: Record<string, number> = { "01": 0.75, "02": 0.65, "03": 0.75, "04": 0.7, "05": 0.7, "06": 0.8, "07": 0.65 };
 const BEDS: Bed[] = [
-  { file: "es/music_a", from: 0, to: beatOf("07") || total, offset: 0, vol: 0.32, fadeIn: 6, fadeOut: 24 },
-  { file: "es/piano", from: Math.max(0, (beatOf("07") || total) - 12), to: total, offset: 0, vol: 0.4, fadeIn: 30, fadeOut: 20 },
+  ...SEQS3.filter((s) => BED_VOL[s.id]).map((s) => {
+    const a = beatOf(s.id);
+    return { file: `es/m_s${Number(s.id)}`, from: Math.max(0, a - PRE), to: Math.min(total, a + s.len + 15), offset: a < PRE ? PRE / B : 0, vol: BED_VOL[s.id], fadeIn: 10, fadeOut: 14 };
+  }),
+  { file: "es/piano", from: beatOf("08") - PRE, to: total, offset: 0, vol: 0.6, fadeIn: 20, fadeOut: 20 },
 ];
 
 export const pick = (only?: string) => (only ? SEQS3.filter((s) => s.id === only) : SEQS3);
 export const beatsOf = (only?: string) => pick(only).reduce((a, s) => a + s.len, 0);
 
-const HUSH = 0.42; // beds under the voice
+const HUSH = 0.5; // beds under the voice
 
 export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
   const { fps } = useVideoConfig();

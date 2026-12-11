@@ -1,152 +1,152 @@
 {
  "L01": {
-  "dur": 5.43,
+  "dur": 5.74,
   "text": "What if Rengoku said yes to Akaza… and became Muzan's worst nightmare?",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "uCsDqgLPcIuRr2vVicub",
+  "gen": "jMGD8K7vCzD00Qs9NSot",
   "model": "eleven_v4",
-  "trim_start": 0.07,
+  "trim_start": 0.09,
   "words": [
    [
     "What",
-    0.09,
-    0.17
+    0.07,
+    0.23
    ],
    [
     "if",
-    0.25,
-    0.41
+    0.31,
+    0.39
    ],
    [
     "Rengoku",
-    0.45,
-    1.05
+    0.47,
+    1.11
    ],
    [
     "said",
-    1.13,
-    1.29
+    1.19,
+    1.35
    ],
    [
     "yes",
-    1.45,
-    1.69
+    1.59,
+    1.83
    ],
    [
     "to",
-    1.77,
-    1.85
+    1.91,
+    1.99
    ],
    [
     "Akaza…",
-    1.93,
-    2.89
+    2.07,
+    2.91
    ],
    [
     "and",
-    2.97,
-    3.05
+    3.327,
+    3.35
    ],
    [
     "became",
-    3.13,
-    3.45
+    3.43,
+    3.75
    ],
    [
     "Muzan's",
-    3.53,
-    4.17
+    3.83,
+    4.47
    ],
    [
     "worst",
-    4.25,
-    4.57
+    4.55,
+    4.87
    ],
    [
     "nightmare?",
-    4.73,
-    5.43
+    4.95,
+    5.74
    ]
   ]
  },
  "L02": {
-  "dur": 5.44,
+  "dur": 5.74,
   "text": "With Tanjiro helpless behind him, Rengoku made the one choice nobody expected.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "iYGrIPZcYrFwE2f8oyRl",
+  "gen": "wo8pOb6xcCjI1KMyPXya",
   "model": "eleven_v4",
-  "trim_start": 0.03,
+  "trim_start": 0.14,
   "words": [
    [
     "With",
     0.0,
-    0.13
+    0.1
    ],
    [
     "Tanjiro",
-    0.21,
-    0.69
+    0.18,
+    0.74
    ],
    [
     "helpless",
-    0.85,
-    1.25
+    0.82,
+    1.3
    ],
    [
     "behind",
-    1.33,
-    1.65
+    1.42,
+    1.7
    ],
    [
     "him,",
-    1.73,
-    2.21
+    1.82,
+    2.007
    ],
    [
     "Rengoku",
-    2.29,
-    2.85
+    2.42,
+    2.98
    ],
    [
     "made",
-    2.93,
-    3.01
+    3.06,
+    3.22
    ],
    [
     "the",
-    3.09,
-    3.25
+    3.34,
+    3.46
    ],
    [
     "one",
-    3.33,
-    3.49
+    3.54,
+    3.7
    ],
    [
     "choice",
-    3.57,
-    4.05
+    3.86,
+    4.26
    ],
    [
     "nobody",
-    4.21,
-    4.61
+    4.42,
+    4.9
    ],
    [
     "expected.",
-    4.93,
-    5.44
+    5.26,
+    5.74
    ]
   ]
  },
  "L03": {
-  "dur": 2.0,
+  "dur": 1.87,
   "text": "Make me a demon.",
   "voice": "Clive - Inspiring and Determined Hero",
   "voice_id": "dnHIANkC4u76O6OE22jT",
-  "gen": "O4i2u2G3SOKGvmyk3Rfw",
+  "gen": "X28msNIU1kpuZm2soWaP",
   "model": "eleven_v4",
   "trim_start": 0.0,
   "words": [
@@ -163,138 +163,138 @@
    [
     "a",
     0.88,
-    0.96
+    1.0
    ],
    [
     "demon.",
     1.12,
-    2.0
+    1.87
    ]
   ]
  },
  "L04": {
-  "dur": 5.9,
+  "dur": 6.7,
   "text": "His wounds vanished. His strength multiplied. Even his flames began to change.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "tvsbSx9tJIDWAMGeeQRu",
+  "gen": "RnAoB8sdHeLANHE6seOQ",
   "model": "eleven_v4",
-  "trim_start": 0.02,
+  "trim_start": 0.05,
   "words": [
    [
     "His",
-    0.0,
-    0.22
+    0.11,
+    0.27
    ],
    [
     "wounds",
-    0.3,
-    0.7
+    0.43,
+    0.83
    ],
    [
     "vanished.",
-    0.78,
-    1.58
+    0.91,
+    1.75
    ],
    [
     "His",
-    1.7,
-    1.82
+    1.95,
+    2.11
    ],
    [
     "strength",
-    2.1,
-    2.38
+    2.19,
+    2.67
    ],
    [
     "multiplied.",
-    2.46,
-    3.58
+    2.83,
+    3.91
    ],
    [
     "Even",
-    3.7,
-    3.82
+    4.27,
+    4.51
    ],
    [
     "his",
-    3.9,
-    4.06
+    4.63,
+    4.75
    ],
    [
     "flames",
-    4.22,
-    4.7
+    4.91,
+    5.39
    ],
    [
     "began",
-    4.78,
-    4.94
+    5.47,
+    5.71
    ],
    [
     "to",
-    5.02,
-    5.1
+    5.79,
+    5.95
    ],
    [
     "change.",
-    5.18,
-    5.9
+    6.23,
+    6.7
    ]
   ]
  },
  "L05": {
-  "dur": 2.98,
+  "dur": 3.01,
   "text": "Then Muzan gave him his first command.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "xXQcf1FDdaSo1AhDeupl",
+  "gen": "mgZMo6xIUivga0BG6v6u",
   "model": "eleven_v4",
-  "trim_start": 0.0,
+  "trim_start": 0.02,
   "words": [
    [
     "Then",
-    0.24,
-    0.4
+    0.22,
+    0.38
    ],
    [
     "Muzan",
-    0.56,
-    1.04
+    0.54,
+    1.02
    ],
    [
     "gave",
-    1.12,
-    1.36
+    1.1,
+    1.26
    ],
    [
     "him",
-    1.44,
-    1.52
+    1.34,
+    1.5
    ],
    [
     "his",
-    1.64,
-    1.76
+    1.62,
+    1.74
    ],
    [
     "first",
-    1.84,
-    2.16
+    1.82,
+    2.14
    ],
    [
     "command.",
-    2.24,
-    2.98
+    2.22,
+    3.01
    ]
   ]
  },
  "L06": {
-  "dur": 1.05,
+  "dur": 1.23,
   "text": "Kill the boy.",
   "voice": "Silas - Weathered Villain",
   "voice_id": "WzVKtqQpTUUQ2JNx8YxI",
-  "gen": "nCmnaqg4iBI6LCE6jqeq",
+  "gen": "iUY8OFFlO2wtQWYQd5Ik",
   "model": "eleven_v4",
   "trim_start": 0.21,
   "words": [
@@ -306,491 +306,455 @@
    [
     "the",
     0.35,
-    0.43
+    0.51
    ],
    [
     "boy.",
-    0.51,
-    1.05
+    0.59,
+    1.23
    ]
   ]
  },
  "L07": {
-  "dur": 3.01,
+  "dur": 3.28,
   "text": "But becoming a demon hadn't changed his promise.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "j99rGuU9UAM2b6RgNWfi",
-  "model": "eleven_v4",
-  "trim_start": 0.0,
-  "words": [
-   [
-    "But",
-    0.0,
-    0.16
-   ],
-   [
-    "becoming",
-    0.24,
-    0.64
-   ],
-   [
-    "a",
-    0.68,
-    0.72
-   ],
-   [
-    "demon",
-    0.88,
-    1.28
-   ],
-   [
-    "hadn't",
-    1.36,
-    1.76
-   ],
-   [
-    "changed",
-    1.92,
-    2.08
-   ],
-   [
-    "his",
-    2.16,
-    2.24
-   ],
-   [
-    "promise.",
-    2.32,
-    3.01
-   ]
-  ]
- },
- "L08": {
-  "dur": 2.13,
-  "text": "Not while I'm still standing.",
-  "voice": "Clive - Inspiring and Determined Hero",
-  "voice_id": "dnHIANkC4u76O6OE22jT",
-  "gen": "Zw7vQmkPk6j7acR1IC8u",
-  "model": "eleven_v4",
-  "trim_start": 0.0,
-  "words": [
-   [
-    "Not",
-    0.16,
-    0.4
-   ],
-   [
-    "while",
-    0.48,
-    0.64
-   ],
-   [
-    "I'm",
-    0.72,
-    0.88
-   ],
-   [
-    "still",
-    0.96,
-    1.28
-   ],
-   [
-    "standing.",
-    1.44,
-    2.13
-   ]
-  ]
- },
- "L09": {
-  "dur": 3.92,
-  "text": "Akaza finally had the immortal rival he always wanted.",
-  "voice": "Mark Vale - Deep Storyteller",
-  "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "GSsvf5JdTRNUtDRMx1fr",
-  "model": "eleven_v4",
-  "trim_start": 0.04,
-  "words": [
-   [
-    "Akaza",
-    0.0,
-    0.6
-   ],
-   [
-    "finally",
-    0.68,
-    1.16
-   ],
-   [
-    "had",
-    1.24,
-    1.32
-   ],
-   [
-    "the",
-    1.4,
-    1.44
-   ],
-   [
-    "immortal",
-    1.48,
-    1.96
-   ],
-   [
-    "rival",
-    2.12,
-    2.52
-   ],
-   [
-    "he",
-    2.68,
-    2.84
-   ],
-   [
-    "always",
-    3.08,
-    3.32
-   ],
-   [
-    "wanted.",
-    3.4,
-    3.92
-   ]
-  ]
- },
- "L10": {
-  "dur": 2.91,
-  "text": "Yes! Fight me forever, Kyojuro!",
-  "voice": "Edward - Loud, Confident and Cocky",
-  "voice_id": "zYcjlYFOd3taleS0gkk3",
-  "gen": "GEybrpzzAYNTLV7KTELd",
-  "model": "eleven_v4",
-  "trim_start": 0.03,
-  "words": [
-   [
-    "Yes!",
-    0.21,
-    0.85
-   ],
-   [
-    "Fight",
-    1.09,
-    1.33
-   ],
-   [
-    "me",
-    1.41,
-    1.49
-   ],
-   [
-    "forever,",
-    1.57,
-    2.05
-   ],
-   [
-    "Kyojuro!",
-    2.13,
-    2.91
-   ]
-  ]
- },
- "L11": {
-  "dur": 3.58,
-  "text": "But now, Rengoku could fight without holding back.",
-  "voice": "Mark Vale - Deep Storyteller",
-  "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "c8yYYKyxmWVIuHJXNaui",
-  "model": "eleven_v4",
-  "trim_start": 0.0,
-  "words": [
-   [
-    "But",
-    0.0,
-    0.16
-   ],
-   [
-    "now,",
-    0.32,
-    0.88
-   ],
-   [
-    "Rengoku",
-    0.96,
-    1.52
-   ],
-   [
-    "could",
-    1.64,
-    1.76
-   ],
-   [
-    "fight",
-    1.84,
-    2.08
-   ],
-   [
-    "without",
-    2.16,
-    2.56
-   ],
-   [
-    "holding",
-    2.64,
-    2.96
-   ],
-   [
-    "back.",
-    3.04,
-    3.58
-   ]
-  ]
- },
- "L12": {
-  "dur": 5.54,
-  "text": "But when the sun rose, Rengoku realized the terrible price of his new power.",
-  "voice": "Mark Vale - Deep Storyteller",
-  "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "7aLCvPiGlATQiqY8Bo9a",
+  "gen": "ddeC7ubqDkWe68gn897X",
   "model": "eleven_v4",
   "trim_start": 0.06,
   "words": [
    [
     "But",
-    0.1,
+    0.02,
     0.18
    ],
    [
-    "when",
-    0.26,
-    0.34
+    "becoming",
+    0.3,
+    0.66
    ],
    [
-    "the",
-    0.42,
-    0.5
-   ],
-   [
-    "sun",
-    0.58,
+    "a",
+    0.74,
     0.82
    ],
    [
-    "rose,",
-    0.9,
-    1.86
+    "demon",
+    0.98,
+    1.38
    ],
    [
-    "Rengoku",
-    1.94,
-    2.58
+    "hadn't",
+    1.54,
+    1.94
    ],
    [
-    "realized",
-    2.66,
-    3.14
-   ],
-   [
-    "the",
-    3.22,
-    3.38
-   ],
-   [
-    "terrible",
-    3.5,
-    3.94
-   ],
-   [
-    "price",
-    4.18,
-    4.42
-   ],
-   [
-    "of",
-    4.46,
-    4.5
+    "changed",
+    2.1,
+    2.26
    ],
    [
     "his",
-    4.58,
-    4.66
+    2.38,
+    2.5
+   ],
+   [
+    "promise.",
+    2.58,
+    3.28
+   ]
+  ]
+ },
+ "L08": {
+  "dur": 2.27,
+  "text": "Not while I'm still standing.",
+  "voice": "Clive - Inspiring and Determined Hero",
+  "voice_id": "dnHIANkC4u76O6OE22jT",
+  "gen": "rVj18zDt8JKuST3z0pOF",
+  "model": "eleven_v4",
+  "trim_start": 0.0,
+  "words": [
+   [
+    "Not",
+    0.24,
+    0.48
+   ],
+   [
+    "while",
+    0.56,
+    0.72
+   ],
+   [
+    "I'm",
+    0.8,
+    0.96
+   ],
+   [
+    "still",
+    1.04,
+    1.36
+   ],
+   [
+    "standing.",
+    1.52,
+    2.27
+   ]
+  ]
+ },
+ "L09": {
+  "dur": 3.82,
+  "text": "Akaza finally had the immortal rival he always wanted.",
+  "voice": "Mark Vale - Deep Storyteller",
+  "voice_id": "PXMcl9zGUnc9w7DofLWk",
+  "gen": "bpuILQbYll6KtO7AxP2K",
+  "model": "eleven_v4",
+  "trim_start": 0.14,
+  "words": [
+   [
+    "Akaza",
+    0.02,
+    0.5
+   ],
+   [
+    "finally",
+    0.66,
+    1.06
+   ],
+   [
+    "had",
+    1.14,
+    1.3
+   ],
+   [
+    "the",
+    1.34,
+    1.38
+   ],
+   [
+    "immortal",
+    1.46,
+    1.86
+   ],
+   [
+    "rival",
+    2.02,
+    2.42
+   ],
+   [
+    "he",
+    2.58,
+    2.74
+   ],
+   [
+    "always",
+    2.82,
+    3.22
+   ],
+   [
+    "wanted.",
+    3.3,
+    3.82
+   ]
+  ]
+ },
+ "L11": {
+  "dur": 3.41,
+  "text": "But now, Rengoku could fight without holding BACK.",
+  "voice": "Mark Vale - Deep Storyteller",
+  "voice_id": "PXMcl9zGUnc9w7DofLWk",
+  "gen": "jCactulDUUPUbAcqtAjX",
+  "model": "eleven_v4",
+  "trim_start": 0.02,
+  "words": [
+   [
+    "But",
+    0.186,
+    0.22
+   ],
+   [
+    "now,",
+    0.3,
+    0.78
+   ],
+   [
+    "Rengoku",
+    0.94,
+    1.5
+   ],
+   [
+    "could",
+    1.62,
+    1.74
+   ],
+   [
+    "fight",
+    1.82,
+    2.06
+   ],
+   [
+    "without",
+    2.26,
+    2.46
+   ],
+   [
+    "holding",
+    2.66,
+    2.86
+   ],
+   [
+    "BACK.",
+    3.06,
+    3.41
+   ]
+  ]
+ },
+ "L12": {
+  "dur": 5.59,
+  "text": "But when the sun rose, Rengoku realized the terrible price of his new power.",
+  "voice": "Mark Vale - Deep Storyteller",
+  "voice_id": "PXMcl9zGUnc9w7DofLWk",
+  "gen": "Sbkdq1gRBE0hRUjxxp8X",
+  "model": "eleven_v4",
+  "trim_start": 0.0,
+  "words": [
+   [
+    "But",
+    0.24,
+    0.4
+   ],
+   [
+    "when",
+    0.48,
+    0.56
+   ],
+   [
+    "the",
+    0.64,
+    0.72
+   ],
+   [
+    "sun",
+    0.8,
+    1.04
+   ],
+   [
+    "rose,",
+    1.12,
+    2.0
+   ],
+   [
+    "Rengoku",
+    2.08,
+    2.72
+   ],
+   [
+    "realized",
+    2.8,
+    3.28
+   ],
+   [
+    "the",
+    3.36,
+    3.44
+   ],
+   [
+    "terrible",
+    3.52,
+    4.08
+   ],
+   [
+    "price",
+    4.28,
+    4.48
+   ],
+   [
+    "of",
+    4.56,
+    4.64
+   ],
+   [
+    "his",
+    4.72,
+    4.8
    ],
    [
     "new",
-    4.74,
-    4.9
+    4.88,
+    4.96
    ],
    [
     "power.",
-    5.14,
-    5.54
+    5.04,
+    5.59
    ]
   ]
  },
  "L13": {
-  "dur": 3.16,
+  "dur": 3.51,
   "text": "Tell my brother… I kept my promise.",
   "voice": "Clive - Inspiring and Determined Hero",
   "voice_id": "dnHIANkC4u76O6OE22jT",
-  "gen": "zwhSgSWIxChNnE7oDkAI",
+  "gen": "3NyVuQAXZbkuJcLOoyZ0",
   "model": "eleven_v4",
-  "trim_start": 0.04,
+  "trim_start": 0.0,
   "words": [
    [
     "Tell",
-    0.2,
-    0.36
+    0.24,
+    0.4
    ],
    [
     "my",
-    0.44,
-    0.52
+    0.48,
+    0.64
    ],
    [
     "brother…",
-    0.6,
-    1.4
+    0.72,
+    1.52
    ],
    [
     "I",
-    1.8,
-    1.96
+    2.0,
+    2.16
    ],
    [
     "kept",
-    2.08,
-    2.2
+    2.24,
+    2.48
    ],
    [
     "my",
-    2.28,
-    2.44
+    2.56,
+    2.72
    ],
    [
     "promise.",
-    2.72,
-    3.16
+    3.0,
+    3.51
    ]
   ]
  },
  "L14": {
-  "dur": 2.95,
+  "dur": 3.11,
   "text": "He didn't become a demon because he feared death.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "pSDPneKeMFIlKqHjazJZ",
+  "gen": "G2MKY6eltP4C2DWyaqzf",
   "model": "eleven_v4",
   "trim_start": 0.01,
   "words": [
    [
     "He",
     0.23,
-    0.283
+    0.31
    ],
    [
     "didn't",
-    0.337,
-    0.55
+    0.39,
+    0.63
    ],
    [
     "become",
-    0.63,
-    0.79
+    0.71,
+    0.95
    ],
    [
     "a",
-    0.87,
-    1.03
+    1.03,
+    1.11
    ],
    [
     "demon",
-    1.163,
-    1.43
+    1.19,
+    1.59
    ],
    [
     "because",
-    1.59,
-    1.75
-   ],
-   [
-    "he",
-    1.83,
+    1.75,
     1.91
    ],
    [
+    "he",
+    2.03,
+    2.15
+   ],
+   [
     "feared",
-    1.99,
-    2.31
+    2.19,
+    2.47
    ],
    [
     "death.",
     2.55,
-    2.95
+    3.11
    ]
   ]
  },
  "L15": {
-  "dur": 4.05,
+  "dur": 3.96,
   "text": "He became one because he refused to let anyone else die.",
   "voice": "Mark Vale - Deep Storyteller",
   "voice_id": "PXMcl9zGUnc9w7DofLWk",
-  "gen": "pXrFyoAIZCPcs4C78fy2",
+  "gen": "rAkvP95lf3DXbBe8y5uv",
   "model": "eleven_v4",
-  "trim_start": 0.0,
+  "trim_start": 0.1,
   "words": [
    [
     "He",
-    0.0,
-    0.16
+    0.06,
+    0.14
    ],
    [
     "became",
-    0.28,
-    0.64
+    0.22,
+    0.7
    ],
    [
     "one",
-    0.72,
-    0.96
+    0.78,
+    0.94
    ],
    [
     "because",
-    1.12,
-    1.36
+    1.02,
+    1.26
    ],
    [
     "he",
-    1.44,
-    1.52
+    1.34,
+    1.42
    ],
    [
     "refused",
-    1.68,
-    2.08
+    1.5,
+    2.06
    ],
    [
     "to",
-    2.16,
-    2.24
+    2.14,
+    2.22
    ],
    [
     "let",
-    2.32,
-    2.4
+    2.38,
+    2.54
    ],
    [
     "anyone",
-    2.56,
-    2.96
+    2.62,
+    2.94
    ],
    [
     "else",
-    3.12,
-    3.44
+    3.1,
+    3.42
    ],
    [
     "die.",
-    3.52,
-    4.05
+    3.5,
+    3.96
    ]
   ]
  }

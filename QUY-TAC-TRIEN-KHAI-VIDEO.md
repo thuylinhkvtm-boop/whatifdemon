@@ -30,6 +30,8 @@
 
 ## 3. Giọng đọc
 
+> Từ EP002 vòng 3, quy tắc giọng đọc mới ở **mục 16** thay cho phần công cụ bên dưới (ElevenLabs v4 + audio tags, áp dụng cho mọi cảnh).
+
 - **Mỗi câu một file** `LNN.wav`, và **tạo từng câu một**. OmniVoice cắt cụt khi gặp đoạn dài.
 - **Kiểm Whisper:** điểm khớp chữ phải ≥ 0,9. Câu dưới ngưỡng thì tạo lại với seed khác, tối đa 8 lần, và giữ lần có điểm cao nhất. Tên riêng (Tanjiro, Muzan…) phải **nghe bằng tai** thêm một lần.
 - **Hậu kỳ từng câu:** cắt im lặng hai đầu (chừa 30 ms đầu, 80 ms cuối) → `loudnorm I=-18:TP=-2` → 48 kHz mono.
@@ -105,6 +107,8 @@
 - Thời gian lấy từ word timestamps của VO thật. Xuất kèm `captions_en.srt`.
 
 ## 10. Âm thanh
+
+> Áp dụng cho EP001. Từ EP002, nhạc nền và cách cân mix theo **mục 16**.
 
 - **Không có nhạc nền** (đã khoá). Mix gồm VO + SFX + nền môi trường (ambience).
 - **SFX tự tổng hợp** (`video/scripts/make_sfx_v2.py` → `public/sfx`, 48 kHz). Mỗi sequence có một danh sách `Sx_SFX`, mỗi tiếng đặt theo hằng số hành động của nó.
@@ -188,3 +192,33 @@
 | ffprobe in ra "123," làm hỏng bước đếm frame | Parse `split(",")[0]` |
 | OmniVoice nuốt chữ hoặc cắt cụt | Tạo từng câu một, kiểm Whisper, đổi seed |
 | Cảnh kết đen quá lâu | Cắt đen ngay trên chữ cuối; phần đen ≤ 0,3 s |
+
+## 16. Quy tắc mới từ EP002 vòng 3 (11/12/2026), áp dụng cho các tập sau
+
+### 16.1 Nguyên nhân → kết quả (liên tục giữa các cảnh)
+- Đòn nào trúng thì vết phải còn ở các cảnh sau, cho đến khi câu chuyện chữa nó. Ví dụ EP002: cảnh 6 Rengoku chém Akaza → cảnh 7 Akaza còn vết cháy (`BurningCut`), gặp nắng thì bỏ chạy; Akaza xé ngực Rengoku → cảnh 7–8 còn sẹo khâu (`StitchScar`); Rengoku bế cậu bé qua nắng → vết bỏng (`Scorch`) lớn dần trong cảnh 7 và còn âm ỉ ở cảnh 8.
+- Vết là overlay theo thân (`overlay` của `Body`, toạ độ rig), nên đi theo hông. Không máu, không gore: vết cháy, muội, đường khâu.
+- Hiệu ứng khói/đốm lửa (`Wisps`, `Embers3`) đặt ở đúng chỗ bị thương và giảm dần theo thời gian.
+- Âm thanh đi cùng nguyên nhân: nắng chạm da có tiếng xèo (`es2_sizzle`), cú trúng có tiếng chém + lửa.
+
+### 16.2 Giọng đọc: ElevenLabs `eleven_v4` + audio tags, cho **mọi** cảnh
+- Mỗi câu một file, viết prompt có tag cảm xúc hợp với cảnh: `[dramatically]`, `[softly]`, `[breathless]`, `[determined]`, `[awed]`, `[ominous]`, `[cold] [whispers]`, `[angry] [deep voice]`, `[intense]`, `[excited]`, `[sad]`, `[warmly] [trembling voice]`, `[emotional]`. Tag đặt ở đầu câu hoặc ngay trước đoạn đổi cảm xúc.
+- Tạo 2 take mỗi câu, chọn take có cảm xúc đúng và đọc rõ tên riêng. Báo số credit trước khi tạo lại.
+- Hậu kỳ như cũ (`tts/make_ep002.py`): cắt im lặng, loudnorm −18 LUFS, 48 kHz mono, lưu word timings. Tag không phải là chữ được đọc: lọc khỏi danh sách từ trước khi canh phụ đề.
+- Chỉ dùng giọng có sẵn trong thư viện, không clone giọng diễn viên thật.
+
+### 16.3 Nhạc nền: mỗi cảnh một bản Epidemic Sound
+- Chọn bản hợp tâm trạng từng cảnh, cắt đúng đoạn năng lượng phù hợp (xem phong bì RMS), từ 0,5 s trước cảnh đến 0,6 s sau cảnh, loudnorm −18 LUFS (`video/scripts/prep_es_round3.py`).
+- Hai bản liền nhau chồng khoảng 1 s và crossfade (fade vào 10 beat, fade ra 14 beat).
+- Mức nền 0,65–0,8; dưới VO tự hạ còn 0,5 (`HUSH`). VO phải cao hơn nhạc khoảng 8–10 dB.
+
+### 16.4 SFX: đa dạng, mỗi tiếng tối đa 2 cảnh
+- Không dùng một SFX cho quá nhiều cảnh: mỗi file tối đa 2 cảnh (trừ tiếng đấm lặp trong cùng một pha).
+- Ưu tiên tiếng thật của Epidemic Sound (katana, bước chân trên đất rừng, ngã xuống đất, xèo lửa, gầm, thì thầm, stinger); tiếng tự tổng hợp chỉ để lấp chỗ trống.
+- Ambience theo nơi chốn: rừng đêm, gió cỏ cho cảnh biến hình, phòng tối cho Muzan, rừng lúc bình minh cho cảnh 7–8 (đã có tiếng chim nên bỏ tiếng chim tổng hợp).
+- Mức gợi ý khi nằm dưới VO: đòn chính 0,5–0,65; whoosh 0,4–0,45; tiếng nhỏ (bước chân, khâu, xương) 0,15–0,35. Đòn lớn rơi vào khoảng nghỉ của VO thì có thể tới 0,8.
+- Giấy phép: ghi ID, tên bản, đoạn cắt và cảnh dùng vào `LICENSING.md`. `public/es/` không đưa lên Git; link tải có chữ ký không bao giờ ghi vào repo hay ghi chú.
+
+### 16.5 Thành phim ngắn hoàn chỉnh
+- Mỗi cảnh: hình (VFX) + giọng (đúng cảm xúc) + nhạc (đúng tâm trạng) + SFX (đúng hành động) cùng kể một nhịp.
+- Thứ tự QA âm thanh: nghe VO rõ trên điện thoại, không tiếng nào lấn VO, chuyển cảnh không hụt hay giật nhạc, master −14 LUFS và ≤ −1 dBTP.

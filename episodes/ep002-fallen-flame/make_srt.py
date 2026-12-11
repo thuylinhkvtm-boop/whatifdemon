@@ -37,6 +37,7 @@ for line, at in starts:
             group = []
 for i in range(len(cues) - 1):  # no overlaps
     cues[i][1] = min(cues[i][1], cues[i + 1][0] - 0.01)
+cues[-1][1] = min(cues[-1][1], t0 / 30)  # never past the end of the video
 
 def wrap(t):
     if len(t) <= 22: return t

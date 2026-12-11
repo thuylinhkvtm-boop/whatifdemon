@@ -6,8 +6,12 @@ Per line: trim silence at both ends (keep 30 ms head / 80 ms tail),
 loudnorm I=-18 TP=-2, 48 kHz mono -> video/public/voice/ep002/LNN.wav.
 Writes ep002_timing.json (duration + word times shifted by the trim).
 Usage: python3 tts/make_ep002.py RAW_DIR PICKS_JSON
+
+Round 3: prompts carry eleven_v4 audio tags ("[sad] But when the sun rose…").
+Tags are performance cues, not spoken words: they are dropped from the word list
+and from "text" so captions and the SRT never show them.
 """
-import json, subprocess, sys, tempfile, os
+import json, os, re, subprocess, sys, tempfile
 import numpy as np
 
 raw, picks_path = sys.argv[1], sys.argv[2]
@@ -41,9 +45,10 @@ for line, p in sorted(picks.items()):
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
                                check=True, capture_output=True, text=True).stdout)
     off = a / SR
-    words = [[w, round(max(0.0, s - off), 3), round(max(0.0, e - off), 3)] for w, s, e in p["words"]]
+    tag = lambda w: w.strip().startswith("[") and w.strip().endswith("]")
+    words = [[w, round(max(0.0, s - off), 3), round(max(0.0, e - off), 3)] for w, s, e in p["words"] if w.strip() and not tag(w)]
     words[-1][2] = min(words[-1][2], round(dur, 3))
-    timing[line] = {"dur": round(dur, 3), "text": p["text"], "voice": p["voice"], "voice_id": p["voice_id"],
+    timing[line] = {"dur": round(dur, 3), "text": re.sub(r"\s*\[[^\]]*\]\s*", " ", p["text"]).strip(), "voice": p["voice"], "voice_id": p["voice_id"],
                     "gen": p["gen"], "model": "eleven_v4", "trim_start": round(off, 3), "words": words}
     print(f"{line} {dur:.2f}s trim {off:.2f}s first word {words[0][1]:.2f}s")
 json.dump(timing, open(os.path.join(out_dir, "ep002_timing.json"), "w"), indent=1, ensure_ascii=False)

@@ -19,8 +19,8 @@ const eyesOf = (head: V3, dx = -0.07): V3 => [head[0] + dx, head[1] + 0.02, head
 // =====================================================================
 // SEQUENCE 01 — hook: "What if Rengoku said yes to Akaza…" (L01)
 // =====================================================================
-export const S1_LEN = 168;
-export const L1 = 4;
+export const S1_LEN = 177;
+export const L1 = 3;
 const OPEN1 = 8; // the eyes open
 const BURST1 = 40; // the flames burst up
 const SHOCK1 = 98; // cut to Akaza's shock
@@ -69,20 +69,20 @@ export const Seq01: React.FC = () => {
   );
 };
 export const S1_SFX: Cue3[] = [
-  { at: 0, file: "es/heartbeat", volume: 0.55 },
-  { at: OPEN1, file: "sfx/swell", volume: 0.4 },
-  { at: BURST1, file: "es/fire_large", volume: 0.75 },
-  { at: BURST1, file: "es/braam", volume: 0.7 },
-  { at: SHOCK1, file: "sfx/whoosh", volume: 0.45 },
-  { at: TURN1, file: "sfx/flame", volume: 0.4 },
+  { at: 0, file: "es/es2_heart_evil", volume: 0.45 },
+  { at: OPEN1, file: "es/es2_strings", volume: 0.35 },
+  { at: BURST1, file: "es/fire_large", volume: 0.6 },
+  { at: BURST1, file: "es/es2_boom_deep", volume: 0.55 },
+  { at: SHOCK1 - 3, file: "es/es2_whoosh_zoom", volume: 0.4 },
+  { at: TURN1, file: "sfx/flame", volume: 0.35 },
 ];
 
 // =====================================================================
 // SEQUENCE 02 — the decision (L02, L03 "Make me a demon.")
 // =====================================================================
-export const S2_LEN = 228;
+export const S2_LEN = 239;
 export const L2 = 3;
-export const L3 = 162;
+export const L3 = 181;
 const TANJ2 = cue3(2, "Tanjiro", L2);
 const RENG2 = cue3(2, "Rengoku", L2) - 4;
 const CHOICE2 = cue3(2, "the", L2) + 8;
@@ -147,16 +147,18 @@ export const Seq02: React.FC = () => {
   );
 };
 export const S2_SFX: Cue3[] = [
-  { at: CHOICE2, file: "sfx/swoosh", volume: 0.3 },
-  { at: ASK2, file: "es/heartbeat", volume: 0.5 },
-  { at: DEMON2 + 4, file: "sfx/curse", volume: 0.45 },
+  { at: CHOICE2, file: "sfx/swoosh", volume: 0.25 },
+  { at: ASK2, file: "es/heartbeat", volume: 0.45 },
+  { at: MAKE2 - 4, file: "es/es2_whispers", volume: 0.3 },
+  { at: DEMON2 + 4, file: "sfx/curse", volume: 0.4 },
+  { at: GRIN2, file: "es/es2_growl", volume: 0.3 },
 ];
 
 // =====================================================================
 // SEQUENCE 03 — transformation (L04)
 // =====================================================================
-export const S3_LEN = 192;
-export const L4 = 5;
+export const S3_LEN = 206;
+export const L4 = 4;
 const ENGULF = 4;
 const WOUNDS = cue3(4, "wounds", L4);
 const VANISH = cue3(4, "vanished", L4) + 20; // crossfade done
@@ -229,12 +231,12 @@ export const Seq03: React.FC = () => {
   );
 };
 export const S3_SFX: Cue3[] = [
-  { at: ENGULF, file: "sfx/curse", volume: 0.6 },
-  { at: ENGULF, file: "es/dark_drone", volume: 0.5 },
-  { at: WOUNDS, file: "sfx/regen", volume: 0.55 },
-  { at: MULT - 4, file: "es/energy", volume: 0.6 },
-  { at: MULT, file: "sfx/boom", volume: 0.7 },
-  { at: MULT, file: "sfx/debris", volume: 0.4 },
-  { at: FLAMES, file: "es/fire_short", volume: 0.6 },
-  { at: CHANGE, file: "es/braam", volume: 0.55 },
+  { at: ENGULF, file: "sfx/curse", volume: 0.5 },
+  { at: ENGULF + 10, file: "es/es2_bones", volume: 0.16 },
+  { at: Math.max(0, MULT - 104), file: "es/es2_riser", volume: 0.4 },
+  { at: WOUNDS, file: "sfx/regen", volume: 0.5 },
+  { at: MULT, file: "es/es2_boom_low", volume: 0.65 },
+  { at: MULT + 2, file: "es/es2_debris_stone", volume: 0.35 },
+  { at: FLAMES, file: "es/fire_short", volume: 0.55 },
+  { at: CHANGE, file: "es/braam", volume: 0.5 },
 ];

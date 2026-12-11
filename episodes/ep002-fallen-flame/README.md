@@ -1,7 +1,7 @@
 # WHAT IF EP002 — "The Fallen Flame"
 
 *What if Rengoku accepted Akaza's offer?* Fan-made alternate timeline. Not affiliated with
-the official Demon Slayer production. Vertical Short, 1080×1920, 30 fps, 59.8 s.
+the official Demon Slayer production. Vertical Short, 1080×1920, 30 fps, 60.0 s.
 
 ## Where everything is
 
@@ -25,7 +25,8 @@ Compositions: `FallenFlame` (whole episode) and `FallenFlameS1` … `FallenFlame
 The music and some effects are Epidemic Sound tracks. They are **not in Git** (the repo is public and
 the licence does not allow redistributing the files). They live in `video/public/es/` on the
 production machine. To rebuild that folder, download the IDs listed in `LICENSING.md` with the
-Epidemic Sound connector and cut them as listed there. Without them the render fails on a missing file.
+Epidemic Sound connector and cut them as listed there (round-3 files: `python3 scripts/prep_es_round3.py <music_dir> <sfx_dir>`).
+Without them the render fails on a missing file.
 
 ## Render
 

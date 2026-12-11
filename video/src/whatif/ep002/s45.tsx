@@ -21,9 +21,9 @@ const eyesOf = (head: V3, dx = -0.07): V3 => [head[0] + dx, head[1] + 0.02, head
 // =====================================================================
 // SEQUENCE 04 — Muzan's command (L05, L06 "Kill the boy." + echo)
 // =====================================================================
-export const S4_LEN = 159;
+export const S4_LEN = 156;
 export const L5 = 5;
-export const L6 = 102;
+export const L6 = 100;
 const MZ = { x: -1.6, z: -5.5, h: H.muzan * 3.1 };
 const RISE4 = 8; // Muzan looms out of the dark
 const MUZAN4 = cue3(5, "Muzan", L5) - 2;
@@ -83,21 +83,21 @@ export const Seq04: React.FC = () => {
   );
 };
 export const S4_SFX: Cue3[] = [
-  { at: 0, file: "es/dark_drone", volume: 0.65 },
-  { at: RISE4, file: "sfx/curse", volume: 0.5 },
-  { at: KILL4, file: "sfx/ring", volume: 0.35 },
+  { at: 0, file: "es/dark_drone", volume: 0.6 },
+  { at: RISE4, file: "es/es2_whispers", volume: 0.3 },
+  { at: KILL4, file: "sfx/ring", volume: 0.3 },
   // the echo of "Kill the boy." inside his head
-  { at: L6 + 10, file: "voice/ep002/L06", volume: 0.32, rate: 0.94 },
-  { at: L6 + 21, file: "voice/ep002/L06", volume: 0.15, rate: 0.9 },
-  { at: TURN4 - 2, file: "es/heartbeat", volume: 0.5 },
+  { at: L6 + 8, file: "voice/ep002/L06", volume: 0.32, rate: 0.94 },
+  { at: L6 + 17, file: "voice/ep002/L06", volume: 0.15, rate: 0.9 },
+  { at: TURN4 - 2, file: "es/es2_heart_evil", volume: 0.4 },
 ];
 
 // =====================================================================
 // SEQUENCE 05 — betrayal (L07, L08 "Not while I'm still standing.")
 // =====================================================================
-export const S5_LEN = 186;
+export const S5_LEN = 180;
 export const L7 = 3;
-export const L8 = 114;
+export const L8 = 110;
 const TURNB = 4; // turns his back on Akaza, toward the boy
 const WAKE5 = 10; // Tanjiro wakes up and sees him
 const AKZ5 = cue3(7, "becoming", L7) + 22;
@@ -194,12 +194,12 @@ export const Seq05: React.FC = () => {
   );
 };
 export const S5_SFX: Cue3[] = [
-  ...[0, 1, 2].map((i) => ({ at: TURNB + 10 + i * 9, file: "sfx/step", volume: 0.35 })),
-  { at: WAKE5 + 10, file: "sfx/swoosh", volume: 0.25 },
-  { at: RAISE5, file: "sfx/draw", volume: 0.5 },
-  { at: RAISE5 + 2, file: "es/heartbeat", volume: 0.55 },
-  { at: SPIN5, file: "es/swing_a", volume: 0.65 },
-  { at: DASH5, file: "sfx/whoosh", volume: 0.55 },
-  { at: STOP5, file: "sfx/ring", volume: 0.6 },
-  { at: STOP5, file: "es/braam", volume: 0.45 },
+  { at: TURNB + 8, file: "es/es2_step_forest", volume: 0.35 },
+  { at: WAKE5 + 10, file: "sfx/swoosh", volume: 0.2 },
+  { at: RAISE5, file: "es/es2_katana", volume: 0.55 },
+  { at: RAISE5 + 2, file: "es/heartbeat", volume: 0.45 },
+  { at: SPIN5, file: "es/swing_a", volume: 0.6 },
+  { at: DASH5, file: "es/es2_whoosh_air", volume: 0.45 },
+  { at: STOP5, file: "sfx/ring", volume: 0.5 },
+  { at: STOP5, file: "es/es2_boom_deep", volume: 0.35 },
 ];

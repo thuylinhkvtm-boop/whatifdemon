@@ -57,6 +57,17 @@ Cut every 1.5–3 s (45–90 beats); the cut lands on the impact or one beat bef
   over 20 beats. No blood.
 - Sun burn (scene 7): `Wisps` smoke and embers on the parts in sunlight, tint per part from `tintFor`.
 - Final eyes (`DarkEyes` in `s78.tsx`): two amber slit eyes on black, lids close over 5 beats.
+- Eye glow sprites always use the soft `glow()` texture; a sprite without a map draws a hard square.
+
+## Cause → effect marks (round 3, `marks78.tsx`)
+
+Wounds carry over from the scene that caused them. Each mark is a torso overlay (`Body overlay`,
+rig units, moves with the hip). No blood: burns, soot and stitches.
+
+- `BurningCut({f, heat})`: Akaza's flame cut from scene 6, charred line with an orange flickering core at [0,150].
+- `StitchScar({opacity})`: Rengoku's healed tear from the uppercut, at the `Wound6` spot [6,160] with five black stitches.
+- `Scorch({f, level, alpha})`: Rengoku's sun burns, four soot spots with ember rings; `level` grows with sun exposure in scene 7 and stays 0.85 in scene 8.
+- Pair each mark with `Wisps` / `Embers3` at the wound and a matching sound (sizzle on a burn).
 
 ## Text
 
@@ -64,8 +75,13 @@ Cut every 1.5–3 s (45–90 beats); the cut lands on the impact or one beat bef
 - Captions `Captions3`: 3 words per page, Inter 900, white with a 16 px dark stroke, keywords coloured
   (DEMON/MUZAN red, KILL THE BOY deep red, IMMORTAL/FLAMES orange, PROMISE/SUN yellow).
 
-## Audio
+## Audio (round 3)
 
-- VO first; everything else ducks to 0.42 under any VO line.
-- Music: dark orchestral bed for scenes 1–6 (0.32), piano for 7–8 (0.4), overlapping for a short crossfade.
-- Master: two-pass loudnorm to −14 LUFS, −2 dBTP (`render_ep002.py master`).
+- VO: ElevenLabs `eleven_v4` with audio tags on every line (see `SCRIPT_AND_SHOTS.md`), −18 LUFS per line.
+- Music: one Epidemic Sound track per scene (`public/es/m_s1…m_s7`, piano for scene 8), cut by
+  `video/scripts/prep_es_round3.py` to the scene plus 0.5 s before and 0.6 s after, −18 LUFS.
+  Beds overlap the cut by about 1 s (fade in 10 beats, out 14). Levels 0.65–0.8 (`BED_VOL` in `Episode3.tsx`).
+- Ducking: beds and ambience drop to 0.5 (`HUSH`) under any VO line, so the voice sits 8–10 dB above the music.
+- SFX: each file in at most two scenes; levels 0.15–0.65 under VO, up to 0.8 for a hit in a VO gap.
+- Ambience by place: forest night (1, 2, 5, 6), grass wind (3), mind room (4), dawn forest (7, 8).
+- Master: two-pass loudnorm to −14 LUFS, −2 dBTP (`render_ep002.py master`); check ≤ −1 dBTP after AAC.
