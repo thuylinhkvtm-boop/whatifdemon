@@ -1,5 +1,9 @@
 # WHAT IF ANIME
 
-The shared Remotion project lives in [video/](video/README.md). [GUN BREATHING](video/series/GUN_BREATHING/README.md) uses a separate landscape entry and shares the existing rig and effects. [Project state](PROJECT_STATE.md) and [foundation handoff](reports/HANDOFF.md) describe what is ready for review.
+The benchmark for this project is the WHAT IF EP001 Tanjiro V2.1 draft (vertical 1080×1920, 30 fps, composition `WhatIfV2`). Every new episode is measured against it.
 
-The vertical Tanjiro pilot uses the original WhatIfV2 composition. Its production rules and outputs remain with [QUY-TAC-TRIEN-KHAI-VIDEO.md](QUY-TAC-TRIEN-KHAI-VIDEO.md) and [V2.1 QA](deliverables/v2.1/QA_REPORT_V2.1.md).
+- Production rules: [QUY-TAC-TRIEN-KHAI-VIDEO.md](QUY-TAC-TRIEN-KHAI-VIDEO.md)
+- V2.1 QA, revision notes and animation registry: [deliverables/v2.1/](deliverables/v2.1/QA_REPORT_V2.1.md)
+- Remotion source: `video/src/whatif/v2/`; render with `video/scripts/render_v2.py`
+- Voice and alignment tools: `tts/`
+- [Project state](PROJECT_STATE.md)
