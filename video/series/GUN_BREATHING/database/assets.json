@@ -1,0 +1,72 @@
+[
+  {
+    "id": "zenitsu-rig",
+    "file": null,
+    "kind": "procedural"
+  },
+  {
+    "id": "akaza-rig",
+    "file": null,
+    "kind": "procedural"
+  },
+  {
+    "id": "nichirin-relic",
+    "file": null,
+    "kind": "procedural"
+  },
+  {
+    "id": "wind-bed",
+    "file": "sfx/wind_loop.wav",
+    "kind": "public"
+  },
+  {
+    "id": "transform-charge",
+    "file": "sfx/charge.wav",
+    "kind": "public"
+  },
+  {
+    "id": "transform-lock",
+    "file": "sfx/clang.wav",
+    "kind": "public"
+  },
+  {
+    "id": "thunder-snap",
+    "file": "sfx/snap.wav",
+    "kind": "public"
+  },
+  {
+    "id": "stone-crack",
+    "file": "sfx/crack.wav",
+    "kind": "public"
+  },
+  {
+    "id": "godspeed-air",
+    "file": "sfx/whoosh.wav",
+    "kind": "public"
+  },
+  {
+    "id": "rank-bass",
+    "file": "sfx/boom.wav",
+    "kind": "public"
+  },
+  {
+    "id": "rank-ding",
+    "file": "sfx/ding.wav",
+    "kind": "public"
+  },
+  {
+    "id": "rank-score",
+    "file": "sfx/score.wav",
+    "kind": "public"
+  },
+  {
+    "id": "rank-rumble",
+    "file": "sfx/rumble.wav",
+    "kind": "public"
+  },
+  {
+    "id": "challenge-bell",
+    "file": "sfx/heartbeat.wav",
+    "kind": "public"
+  }
+]

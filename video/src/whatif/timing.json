@@ -1,0 +1,1167 @@
+[
+ {
+  "line": 1,
+  "file": "L01.wav",
+  "duration": 5.52,
+  "text": "Nếu Muzan biến Tanjiro thành quỷ thay vì Nezuko, toàn bộ cốt truyện Demon Slayer có thể bị đảo ngược.",
+  "match": 1.0,
+  "heard": "nếu muzan biến tanjiro thành quỷ thay vì nezuko toàn bộ cốt truyện demon slayer có thể bị đảo ngược",
+  "words": [
+   {
+    "w": "Nếu",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "w": "Muzan",
+    "start": 0.28,
+    "end": 0.62
+   },
+   {
+    "w": "biến",
+    "start": 0.62,
+    "end": 0.88
+   },
+   {
+    "w": "Tanjiro",
+    "start": 0.88,
+    "end": 1.42
+   },
+   {
+    "w": "thành",
+    "start": 1.42,
+    "end": 1.64
+   },
+   {
+    "w": "quỷ",
+    "start": 1.64,
+    "end": 2.02
+   },
+   {
+    "w": "thay",
+    "start": 2.02,
+    "end": 2.28
+   },
+   {
+    "w": "vì",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "w": "Nezuko,",
+    "start": 2.4,
+    "end": 2.98
+   },
+   {
+    "w": "toàn",
+    "start": 3.22,
+    "end": 3.32
+   },
+   {
+    "w": "bộ",
+    "start": 3.32,
+    "end": 3.52
+   },
+   {
+    "w": "cốt",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "w": "truyện",
+    "start": 3.6,
+    "end": 3.82
+   },
+   {
+    "w": "Demon",
+    "start": 3.82,
+    "end": 4.14
+   },
+   {
+    "w": "Slayer",
+    "start": 4.14,
+    "end": 4.62
+   },
+   {
+    "w": "có",
+    "start": 4.62,
+    "end": 4.84
+   },
+   {
+    "w": "thể",
+    "start": 4.84,
+    "end": 4.94
+   },
+   {
+    "w": "bị",
+    "start": 4.94,
+    "end": 5.08
+   },
+   {
+    "w": "đảo",
+    "start": 5.08,
+    "end": 5.24
+   },
+   {
+    "w": "ngược.",
+    "start": 5.24,
+    "end": 5.4
+   }
+  ]
+ },
+ {
+  "line": 2,
+  "file": "L02.wav",
+  "duration": 4.0,
+  "text": "Đầu tiên, Nezuko sẽ được Giyu đưa đi huấn luyện trở thành kiếm sĩ diệt quỷ.",
+  "match": 1.0,
+  "heard": "đầu tiên nezuko sẽ được giyu đưa đi huấn luyện trở thành kiếm sĩ diệt quỷ",
+  "words": [
+   {
+    "w": "Đầu",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "w": "tiên,",
+    "start": 0.3,
+    "end": 0.74
+   },
+   {
+    "w": "Nezuko",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "w": "sẽ",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "w": "được",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "w": "Giyu",
+    "start": 1.56,
+    "end": 1.96
+   },
+   {
+    "w": "đưa",
+    "start": 1.96,
+    "end": 2.14
+   },
+   {
+    "w": "đi",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "w": "huấn",
+    "start": 2.3,
+    "end": 2.48
+   },
+   {
+    "w": "luyện",
+    "start": 2.48,
+    "end": 2.76
+   },
+   {
+    "w": "trở",
+    "start": 2.76,
+    "end": 2.9
+   },
+   {
+    "w": "thành",
+    "start": 2.9,
+    "end": 3.04
+   },
+   {
+    "w": "kiếm",
+    "start": 3.04,
+    "end": 3.3
+   },
+   {
+    "w": "sĩ",
+    "start": 3.3,
+    "end": 3.4
+   },
+   {
+    "w": "diệt",
+    "start": 3.4,
+    "end": 3.66
+   },
+   {
+    "w": "quỷ.",
+    "start": 3.66,
+    "end": 3.84
+   }
+  ]
+ },
+ {
+  "line": 3,
+  "file": "L03.wav",
+  "duration": 5.52,
+  "text": "Trong khi đó, Tanjiro sở hữu khả năng tái tạo cơ thể, sức mạnh vượt xa con người và khứu giác được khuếch đại.",
+  "match": 1.0,
+  "heard": "trong khi đó tanjiro sở hữu khả năng tái tạo cơ thể sức mạnh vượt xa con người và khứu giác được khuếch đại",
+  "words": [
+   {
+    "w": "Trong",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "khi",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "w": "đó,",
+    "start": 0.4,
+    "end": 0.74
+   },
+   {
+    "w": "Tanjiro",
+    "start": 1.0,
+    "end": 1.3
+   },
+   {
+    "w": "sở",
+    "start": 1.3,
+    "end": 1.46
+   },
+   {
+    "w": "hữu",
+    "start": 1.46,
+    "end": 1.68
+   },
+   {
+    "w": "khả",
+    "start": 1.68,
+    "end": 1.82
+   },
+   {
+    "w": "năng",
+    "start": 1.82,
+    "end": 1.98
+   },
+   {
+    "w": "tái",
+    "start": 1.98,
+    "end": 2.22
+   },
+   {
+    "w": "tạo",
+    "start": 2.22,
+    "end": 2.36
+   },
+   {
+    "w": "cơ",
+    "start": 2.36,
+    "end": 2.54
+   },
+   {
+    "w": "thể,",
+    "start": 2.54,
+    "end": 2.92
+   },
+   {
+    "w": "sức",
+    "start": 3.16,
+    "end": 3.32
+   },
+   {
+    "w": "mạnh",
+    "start": 3.32,
+    "end": 3.48
+   },
+   {
+    "w": "vượt",
+    "start": 3.48,
+    "end": 3.78
+   },
+   {
+    "w": "xa",
+    "start": 3.78,
+    "end": 3.9
+   },
+   {
+    "w": "con",
+    "start": 3.9,
+    "end": 4.08
+   },
+   {
+    "w": "người",
+    "start": 4.08,
+    "end": 4.28
+   },
+   {
+    "w": "và",
+    "start": 4.28,
+    "end": 4.44
+   },
+   {
+    "w": "khứu",
+    "start": 4.44,
+    "end": 4.7
+   },
+   {
+    "w": "giác",
+    "start": 4.7,
+    "end": 4.86
+   },
+   {
+    "w": "được",
+    "start": 4.86,
+    "end": 5.04
+   },
+   {
+    "w": "khuếch",
+    "start": 5.04,
+    "end": 5.28
+   },
+   {
+    "w": "đại.",
+    "start": 5.28,
+    "end": 5.36
+   }
+  ]
+ },
+ {
+  "line": 4,
+  "file": "L04.wav",
+  "duration": 3.84,
+  "text": "Cậu có thể phát hiện những con quỷ đang ẩn náu ngay cả khi chúng chưa xuất hiện.",
+  "match": 1.0,
+  "heard": "cậu có thể phát hiện những con quỷ đang ẩn náu ngay cả khi chúng chưa xuất hiện",
+  "words": [
+   {
+    "w": "Cậu",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "có",
+    "start": 0.24,
+    "end": 0.38
+   },
+   {
+    "w": "thể",
+    "start": 0.38,
+    "end": 0.48
+   },
+   {
+    "w": "phát",
+    "start": 0.48,
+    "end": 0.64
+   },
+   {
+    "w": "hiện",
+    "start": 0.64,
+    "end": 0.82
+   },
+   {
+    "w": "những",
+    "start": 0.82,
+    "end": 1.0
+   },
+   {
+    "w": "con",
+    "start": 1.0,
+    "end": 1.18
+   },
+   {
+    "w": "quỷ",
+    "start": 1.18,
+    "end": 1.4
+   },
+   {
+    "w": "đang",
+    "start": 1.4,
+    "end": 1.56
+   },
+   {
+    "w": "ẩn",
+    "start": 1.56,
+    "end": 1.82
+   },
+   {
+    "w": "náu",
+    "start": 1.82,
+    "end": 2.14
+   },
+   {
+    "w": "ngay",
+    "start": 2.14,
+    "end": 2.36
+   },
+   {
+    "w": "cả",
+    "start": 2.36,
+    "end": 2.54
+   },
+   {
+    "w": "khi",
+    "start": 2.54,
+    "end": 2.8
+   },
+   {
+    "w": "chúng",
+    "start": 2.8,
+    "end": 3.02
+   },
+   {
+    "w": "chưa",
+    "start": 3.02,
+    "end": 3.3
+   },
+   {
+    "w": "xuất",
+    "start": 3.3,
+    "end": 3.52
+   },
+   {
+    "w": "hiện.",
+    "start": 3.52,
+    "end": 3.66
+   }
+  ]
+ },
+ {
+  "line": 5,
+  "file": "L05.wav",
+  "duration": 4.64,
+  "text": "Tại chuyến tàu Vô Tận, khi Akaza đâm xuyên bụng Tanjiro, vết thương lập tức tái tạo.",
+  "match": 1.0,
+  "heard": "tại chuyến tàu vô tận khi akaza đâm xuyên bụng tanjiro vết thương lập tức tái tạo",
+  "words": [
+   {
+    "w": "Tại",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "chuyến",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "w": "tàu",
+    "start": 0.44,
+    "end": 0.58
+   },
+   {
+    "w": "Vô",
+    "start": 0.58,
+    "end": 0.78
+   },
+   {
+    "w": "Tận,",
+    "start": 0.78,
+    "end": 1.12
+   },
+   {
+    "w": "khi",
+    "start": 1.32,
+    "end": 1.46
+   },
+   {
+    "w": "Akaza",
+    "start": 1.46,
+    "end": 2.0
+   },
+   {
+    "w": "đâm",
+    "start": 2.0,
+    "end": 2.26
+   },
+   {
+    "w": "xuyên",
+    "start": 2.26,
+    "end": 2.48
+   },
+   {
+    "w": "bụng",
+    "start": 2.48,
+    "end": 2.74
+   },
+   {
+    "w": "Tanjiro,",
+    "start": 2.74,
+    "end": 3.42
+   },
+   {
+    "w": "vết",
+    "start": 3.6,
+    "end": 3.66
+   },
+   {
+    "w": "thương",
+    "start": 3.66,
+    "end": 3.8
+   },
+   {
+    "w": "lập",
+    "start": 3.8,
+    "end": 3.94
+   },
+   {
+    "w": "tức",
+    "start": 3.94,
+    "end": 4.1
+   },
+   {
+    "w": "tái",
+    "start": 4.1,
+    "end": 4.32
+   },
+   {
+    "w": "tạo.",
+    "start": 4.32,
+    "end": 4.5
+   }
+  ]
+ },
+ {
+  "line": 6,
+  "file": "L06.wav",
+  "duration": 3.6,
+  "text": "Akaza nhận ra mình đang chiến đấu với một con quỷ biết sử dụng kiếm thuật.",
+  "match": 1.0,
+  "heard": "akaza nhận ra mình đang chiến đấu với một con quỷ biết sử dụng kiếm thuật",
+  "words": [
+   {
+    "w": "Akaza",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "w": "nhận",
+    "start": 0.52,
+    "end": 0.7
+   },
+   {
+    "w": "ra",
+    "start": 0.7,
+    "end": 0.82
+   },
+   {
+    "w": "mình",
+    "start": 0.82,
+    "end": 1.0
+   },
+   {
+    "w": "đang",
+    "start": 1.0,
+    "end": 1.28
+   },
+   {
+    "w": "chiến",
+    "start": 1.28,
+    "end": 1.48
+   },
+   {
+    "w": "đấu",
+    "start": 1.48,
+    "end": 1.66
+   },
+   {
+    "w": "với",
+    "start": 1.66,
+    "end": 1.88
+   },
+   {
+    "w": "một",
+    "start": 1.88,
+    "end": 2.1
+   },
+   {
+    "w": "con",
+    "start": 2.1,
+    "end": 2.28
+   },
+   {
+    "w": "quỷ",
+    "start": 2.28,
+    "end": 2.52
+   },
+   {
+    "w": "biết",
+    "start": 2.52,
+    "end": 2.7
+   },
+   {
+    "w": "sử",
+    "start": 2.7,
+    "end": 2.92
+   },
+   {
+    "w": "dụng",
+    "start": 2.92,
+    "end": 3.1
+   },
+   {
+    "w": "kiếm",
+    "start": 3.1,
+    "end": 3.32
+   },
+   {
+    "w": "thuật.",
+    "start": 3.32,
+    "end": 3.46
+   }
+  ]
+ },
+ {
+  "line": 7,
+  "file": "L07.wav",
+  "duration": 5.68,
+  "text": "Nhưng mọi chuyện trở nên nguy hiểm hơn khi Tanjiro thức tỉnh Huyết Quỷ Thuật, kết hợp nó với Hơi thở Mặt Trời.",
+  "match": 1.0,
+  "heard": "nhưng mọi chuyện trở nên nguy hiểm hơn khi tanjiro thức tỉnh huyết quỷ thuật kết hợp nó với hơi thở mặt trời",
+  "words": [
+   {
+    "w": "Nhưng",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "w": "mọi",
+    "start": 0.34,
+    "end": 0.5
+   },
+   {
+    "w": "chuyện",
+    "start": 0.5,
+    "end": 0.7
+   },
+   {
+    "w": "trở",
+    "start": 0.7,
+    "end": 0.8
+   },
+   {
+    "w": "nên",
+    "start": 0.8,
+    "end": 0.96
+   },
+   {
+    "w": "nguy",
+    "start": 0.96,
+    "end": 1.16
+   },
+   {
+    "w": "hiểm",
+    "start": 1.16,
+    "end": 1.38
+   },
+   {
+    "w": "hơn",
+    "start": 1.38,
+    "end": 1.72
+   },
+   {
+    "w": "khi",
+    "start": 1.72,
+    "end": 2.12
+   },
+   {
+    "w": "Tanjiro",
+    "start": 2.12,
+    "end": 2.62
+   },
+   {
+    "w": "thức",
+    "start": 2.62,
+    "end": 2.8
+   },
+   {
+    "w": "tỉnh",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "w": "Huyết",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "w": "Quỷ",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "w": "Thuật,",
+    "start": 3.28,
+    "end": 3.88
+   },
+   {
+    "w": "kết",
+    "start": 4.0,
+    "end": 4.14
+   },
+   {
+    "w": "hợp",
+    "start": 4.14,
+    "end": 4.36
+   },
+   {
+    "w": "nó",
+    "start": 4.36,
+    "end": 4.56
+   },
+   {
+    "w": "với",
+    "start": 4.56,
+    "end": 4.74
+   },
+   {
+    "w": "Hơi",
+    "start": 4.74,
+    "end": 4.88
+   },
+   {
+    "w": "thở",
+    "start": 4.88,
+    "end": 5.04
+   },
+   {
+    "w": "Mặt",
+    "start": 5.04,
+    "end": 5.26
+   },
+   {
+    "w": "Trời.",
+    "start": 5.26,
+    "end": 5.46
+   }
+  ]
+ },
+ {
+  "line": 8,
+  "file": "L08.wav",
+  "duration": 3.28,
+  "text": "Muzan lập tức tìm cách tiêu diệt Tanjiro bằng lời nguyền trong máu.",
+  "match": 1.0,
+  "heard": "muzan lập tức tìm cách tiêu diệt tanjiro bằng lời nguyền trong máu",
+  "words": [
+   {
+    "w": "Muzan",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "w": "lập",
+    "start": 0.4,
+    "end": 0.58
+   },
+   {
+    "w": "tức",
+    "start": 0.58,
+    "end": 0.74
+   },
+   {
+    "w": "tìm",
+    "start": 0.74,
+    "end": 0.94
+   },
+   {
+    "w": "cách",
+    "start": 0.94,
+    "end": 1.08
+   },
+   {
+    "w": "tiêu",
+    "start": 1.08,
+    "end": 1.3
+   },
+   {
+    "w": "diệt",
+    "start": 1.3,
+    "end": 1.56
+   },
+   {
+    "w": "Tanjiro",
+    "start": 1.56,
+    "end": 2.08
+   },
+   {
+    "w": "bằng",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "w": "lời",
+    "start": 2.24,
+    "end": 2.4
+   },
+   {
+    "w": "nguyền",
+    "start": 2.4,
+    "end": 2.7
+   },
+   {
+    "w": "trong",
+    "start": 2.7,
+    "end": 2.88
+   },
+   {
+    "w": "máu.",
+    "start": 2.88,
+    "end": 3.16
+   }
+  ]
+ },
+ {
+  "line": 9,
+  "file": "L09.wav",
+  "duration": 3.36,
+  "text": "Tuy nhiên, Tamayo đã giúp cậu thoát khỏi sự kiểm soát của hắn.",
+  "match": 1.0,
+  "heard": "tuy nhiên tamayo đã giúp cậu thoát khỏi sự kiểm soát của hắn",
+  "words": [
+   {
+    "w": "Tuy",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "w": "nhiên,",
+    "start": 0.22,
+    "end": 0.86
+   },
+   {
+    "w": "Tamayo",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "w": "đã",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "w": "giúp",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "w": "cậu",
+    "start": 1.6,
+    "end": 1.82
+   },
+   {
+    "w": "thoát",
+    "start": 1.82,
+    "end": 2.04
+   },
+   {
+    "w": "khỏi",
+    "start": 2.04,
+    "end": 2.22
+   },
+   {
+    "w": "sự",
+    "start": 2.22,
+    "end": 2.46
+   },
+   {
+    "w": "kiểm",
+    "start": 2.46,
+    "end": 2.66
+   },
+   {
+    "w": "soát",
+    "start": 2.66,
+    "end": 2.84
+   },
+   {
+    "w": "của",
+    "start": 2.84,
+    "end": 3.0
+   },
+   {
+    "w": "hắn.",
+    "start": 3.0,
+    "end": 3.16
+   }
+  ]
+ },
+ {
+  "line": 10,
+  "file": "L10.wav",
+  "duration": 6.48,
+  "text": "Và nếu Tanjiro chinh phục được ánh mặt trời như Nezuko trong nguyên tác, cậu sẽ sở hữu thứ mà Muzan theo đuổi suốt hàng nghìn năm.",
+  "match": 1.0,
+  "heard": "và nếu tanjiro chinh phục được ánh mặt trời như nezuko trong nguyên tác cậu sẽ sở hữu thứ mà muzan theo đuổi suốt hàng nghìn năm",
+  "words": [
+   {
+    "w": "Và",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "w": "nếu",
+    "start": 0.26,
+    "end": 0.5
+   },
+   {
+    "w": "Tanjiro",
+    "start": 0.5,
+    "end": 0.96
+   },
+   {
+    "w": "chinh",
+    "start": 0.96,
+    "end": 1.14
+   },
+   {
+    "w": "phục",
+    "start": 1.14,
+    "end": 1.36
+   },
+   {
+    "w": "được",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "w": "ánh",
+    "start": 1.52,
+    "end": 1.7
+   },
+   {
+    "w": "mặt",
+    "start": 1.7,
+    "end": 1.88
+   },
+   {
+    "w": "trời",
+    "start": 1.88,
+    "end": 2.08
+   },
+   {
+    "w": "như",
+    "start": 2.08,
+    "end": 2.26
+   },
+   {
+    "w": "Nezuko",
+    "start": 2.26,
+    "end": 2.7
+   },
+   {
+    "w": "trong",
+    "start": 2.7,
+    "end": 2.86
+   },
+   {
+    "w": "nguyên",
+    "start": 2.86,
+    "end": 3.1
+   },
+   {
+    "w": "tác,",
+    "start": 3.1,
+    "end": 3.58
+   },
+   {
+    "w": "cậu",
+    "start": 3.66,
+    "end": 3.82
+   },
+   {
+    "w": "sẽ",
+    "start": 3.82,
+    "end": 3.94
+   },
+   {
+    "w": "sở",
+    "start": 3.94,
+    "end": 4.1
+   },
+   {
+    "w": "hữu",
+    "start": 4.1,
+    "end": 4.3
+   },
+   {
+    "w": "thứ",
+    "start": 4.3,
+    "end": 4.54
+   },
+   {
+    "w": "mà",
+    "start": 4.54,
+    "end": 4.78
+   },
+   {
+    "w": "Muzan",
+    "start": 4.78,
+    "end": 5.12
+   },
+   {
+    "w": "theo",
+    "start": 5.12,
+    "end": 5.36
+   },
+   {
+    "w": "đuổi",
+    "start": 5.36,
+    "end": 5.54
+   },
+   {
+    "w": "suốt",
+    "start": 5.54,
+    "end": 5.76
+   },
+   {
+    "w": "hàng",
+    "start": 5.76,
+    "end": 5.92
+   },
+   {
+    "w": "nghìn",
+    "start": 5.92,
+    "end": 6.06
+   },
+   {
+    "w": "năm.",
+    "start": 6.06,
+    "end": 6.24
+   }
+  ]
+ },
+ {
+  "line": 11,
+  "file": "L11.wav",
+  "duration": 2.56,
+  "text": "Lúc này, Muzan không chỉ muốn giết Tanjiro.",
+  "match": 1.0,
+  "heard": "lúc này muzan không chỉ muốn giết tanjiro",
+  "words": [
+   {
+    "w": "Lúc",
+    "start": 0.0,
+    "end": 0.32
+   },
+   {
+    "w": "này,",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "w": "Muzan",
+    "start": 0.94,
+    "end": 1.16
+   },
+   {
+    "w": "không",
+    "start": 1.16,
+    "end": 1.36
+   },
+   {
+    "w": "chỉ",
+    "start": 1.36,
+    "end": 1.48
+   },
+   {
+    "w": "muốn",
+    "start": 1.48,
+    "end": 1.62
+   },
+   {
+    "w": "giết",
+    "start": 1.62,
+    "end": 1.86
+   },
+   {
+    "w": "Tanjiro.",
+    "start": 1.86,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "line": 12,
+  "file": "L12.wav",
+  "duration": 2.96,
+  "text": "Hắn muốn ăn thịt cậu để trở thành sinh vật bất tử hoàn hảo.",
+  "match": 1.0,
+  "heard": "hắn muốn ăn thịt cậu để trở thành sinh vật bất tử hoàn hảo",
+  "words": [
+   {
+    "w": "Hắn",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "w": "muốn",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "w": "ăn",
+    "start": 0.4,
+    "end": 0.54
+   },
+   {
+    "w": "thịt",
+    "start": 0.54,
+    "end": 0.8
+   },
+   {
+    "w": "cậu",
+    "start": 0.8,
+    "end": 1.08
+   },
+   {
+    "w": "để",
+    "start": 1.08,
+    "end": 1.26
+   },
+   {
+    "w": "trở",
+    "start": 1.26,
+    "end": 1.38
+   },
+   {
+    "w": "thành",
+    "start": 1.38,
+    "end": 1.58
+   },
+   {
+    "w": "sinh",
+    "start": 1.58,
+    "end": 1.82
+   },
+   {
+    "w": "vật",
+    "start": 1.82,
+    "end": 2.0
+   },
+   {
+    "w": "bất",
+    "start": 2.0,
+    "end": 2.22
+   },
+   {
+    "w": "tử",
+    "start": 2.22,
+    "end": 2.42
+   },
+   {
+    "w": "hoàn",
+    "start": 2.42,
+    "end": 2.64
+   },
+   {
+    "w": "hảo.",
+    "start": 2.64,
+    "end": 2.82
+   }
+  ]
+ }
+]

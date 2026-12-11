@@ -1,0 +1,128 @@
+[
+  {
+    "id": "thunder",
+    "name": "Thunder Breathing",
+    "visualLanguage": "Angular forks with abrupt cuts",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "TECHNICAL_PREVIEW",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "flame",
+    "name": "Flame Breathing",
+    "visualLanguage": "Vertical ember plumes with sweeping arcs",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "TECHNICAL_PREVIEW",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "water",
+    "name": "Water Breathing",
+    "visualLanguage": "Low ripples following connected motion",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "TECHNICAL_PREVIEW",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "insect",
+    "name": "Insect Breathing",
+    "visualLanguage": "Wingbeats and pinprick clusters",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "mist",
+    "name": "Mist Breathing",
+    "visualLanguage": "Occluding sheets with gaps",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "wind",
+    "name": "Wind Breathing",
+    "visualLanguage": "Long coiling ribbons",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "sound",
+    "name": "Sound Breathing",
+    "visualLanguage": "Concentric staggered pulses",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "beast",
+    "name": "Beast Breathing",
+    "visualLanguage": "Opposed scratch marks",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "love",
+    "name": "Love Breathing",
+    "visualLanguage": "Broad looping ribbons",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "serpent",
+    "name": "Serpent Breathing",
+    "visualLanguage": "S curves",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "stone",
+    "name": "Stone Breathing",
+    "visualLanguage": "Heavy rising then collapsing debris",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "flower",
+    "name": "Flower Breathing",
+    "visualLanguage": "Petal bursts at direction changes",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "moon",
+    "name": "Moon Breathing",
+    "visualLanguage": "Offset crescents",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  },
+  {
+    "id": "sun",
+    "name": "Sun Breathing",
+    "visualLanguage": "Linked corona arcs",
+    "provenance": "CANON",
+    "visualLanguageProvenance": "ORIGINAL_SERIES_CREATION",
+    "themeStatus": "DESIGN_ONLY",
+    "approvalStatus": "DRAFT"
+  }
+]

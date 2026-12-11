@@ -1,0 +1,28 @@
+{
+  "id": "zenitsu",
+  "name": "Zenitsu Agatsuma",
+  "breathingStyleId": "thunder",
+  "affiliation": "Demon Slayer Corps",
+  "canonReference": "https://demonslayer-anime.com/eda/character/?id=03",
+  "provenance": "CANON",
+  "assetId": "zenitsu-rig",
+  "canonAbilities": ["Keen hearing", "Thunder Breathing"],
+  "canonForms": ["Thunderclap and Flash", "Flaming Thunder God"],
+  "existingVariations": ["Sixfold", "Eightfold", "Godspeed"],
+  "adaptationIds": [
+    "flash-shot",
+    "thunder-chain",
+    "godspeed-flash",
+    "thunder-god-ascension"
+  ],
+  "strengths": ["Short acceleration window", "Distinct visual cadence"],
+  "weaknesses": ["Readable recovery", "Predictable approach if repeated"],
+  "matchupIds": ["gb001"],
+  "visualIdentity": "Amber triangular haori and a low, eyes-closed charge.",
+  "animationRequirements": [
+    "Grounded windup",
+    "Full-body dash",
+    "Brake and recover"
+  ],
+  "approvalStatus": "REVIEW_REQUIRED"
+}

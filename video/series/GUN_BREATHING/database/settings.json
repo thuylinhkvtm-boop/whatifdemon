@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "thresholdStatus": "REVIEW_REQUIRED",
+  "weights": {
+    "compatibility": 30,
+    "adaptability": 25,
+    "combat": 25,
+    "counterplay": 20
+  },
+  "thresholds": {
+    "SS": 95,
+    "S": 85,
+    "A": 75,
+    "B": 65,
+    "C": 50,
+    "D": 0
+  },
+  "voice": {
+    "provider": "ElevenLabs",
+    "gateway": "Vibi",
+    "name": "Joel",
+    "voiceId": "Xju4Klbc1r0SkckSAl5Q",
+    "language": "en"
+  }
+}

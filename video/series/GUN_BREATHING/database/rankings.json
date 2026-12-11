@@ -1,0 +1,34 @@
+[
+  {
+    "id": "zenitsu-v1",
+    "characterId": "zenitsu",
+    "episodeId": "GB001",
+    "rulesVersion": "1.0",
+    "scores": {
+      "compatibility": 95,
+      "adaptability": 92,
+      "combat": 89,
+      "counterplay": 78
+    },
+    "expectedRank": "S",
+    "evidence": [
+      {
+        "formId": "flash-shot",
+        "reason": "The path and launch are readable in a single action."
+      },
+      {
+        "formId": "thunder-chain",
+        "reason": "The multiple echoes support the successive recoveries."
+      },
+      {
+        "formId": "thunder-god-ascension",
+        "reason": "The ultimate concentrates the pressure in one brief window."
+      },
+      {
+        "formId": "godspeed-flash",
+        "reason": "Tracking an opponent still leaves a punishable recovery."
+      }
+    ],
+    "approvalStatus": "DRAFT"
+  }
+]
