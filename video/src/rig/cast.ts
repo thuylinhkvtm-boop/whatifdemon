@@ -7,4 +7,5 @@ export const CHAR_HEIGHT = {
   giyu: 2.55,
   muzan: 2.66,
   tamayo: 2.05,
+  rengoku: 2.58,
 };
