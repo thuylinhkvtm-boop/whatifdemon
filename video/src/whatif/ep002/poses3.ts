@@ -122,3 +122,53 @@ export const RD_THREAT = P(TJ_STANCE, {
   eyeSize: 0.85,
   mouth: "grit",
 });
+
+// ---------------------------------------------------------------------
+// Fight v2 (scene 6 redesign): Rengoku's own fighting poses, built from his
+// standing pose instead of the V2.1 Tanjiro fight poses. Native facing −x.
+// Flame stance: very low and wide, blade level at the shoulder pointing at the enemy
+export const RD_FLAME_STANCE = P(RD_STAND, {
+  hip: [24, 112], lean: -16, footL: [-200, 13], footR: [160, 13],
+  sword: { hands: "LR", grip: [30, 330], angle: 182 }, elbowL: -1, elbowR: 1,
+  headLift: -8, headTilt: -6, gaze: [-1, 0], eyeOpen: 1.3, eyeSize: 1.0, browAngle: 34, mouth: "grin",
+});
+// dropping out of the sky, both hands driving the blade straight down
+export const RD_PLUNGE = P(RD_STAND, {
+  hip: [0, 172], lean: 4, footL: [-70, 92], footR: [80, 58],
+  sword: { hands: "LR", grip: [10, 330], angle: -90 }, elbowL: -1, elbowR: 1,
+  headLift: -4, gaze: [0, -1], eyeOpen: 1.3, eyeSize: 1.0, browAngle: 36, mouth: "shout",
+});
+// thrown back by the uppercut: legs off the ground, arms flung out
+export const RD_LAUNCHED = P(RD_STAND, {
+  hip: [40, 160], lean: -30, footL: [-30, 70], footR: [110, 30],
+  handL: [-210, 380], sword: { hands: "R", grip: [190, 360], angle: 40 }, elbowL: 1,
+  headTilt: 18, headLift: 6, gaze: [0, 1], eyeOpen: 1.2, eyeSize: 0.9, browAngle: 10, mouth: "o",
+});
+// lands in a slide, blade dragged along the ground for balance
+export const RD_SLIDE = P(RD_STAND, {
+  hip: [50, 104], lean: -22, footL: [-170, 13], footR: [140, 13],
+  sword: { hands: "R", grip: [150, 150], angle: -20 }, handL: [-140, 220], elbowL: 1,
+  headLift: -6, gaze: [-1, 0], eyeOpen: 1.15, eyeSize: 0.95, browAngle: 26, mouth: "grit",
+});
+// the creepy calm after the wound closes: slow head tilt, wide black eyes, too-wide grin
+export const RD_GRIN = P(RD_STAND, {
+  hip: [0, 164], lean: 2, sword: { hands: "R", grip: [70, 230], angle: -100 },
+  headTilt: 24, headLift: 6, headTurn: -0.1, gaze: [0, 0], eyeOpen: 1.38, eyeSize: 1.08, browRaise: 0.4, browAngle: 8, mouth: "grin",
+});
+// draws the burning ring into himself: free hand open and raised, blade low behind
+export const RD_DRAW = P(RD_STAND, {
+  hip: [10, 150], lean: 6, footL: [-140, 13], footR: [120, 13],
+  handL: [-150, 470], elbowL: 1, frontL: 1, sword: { hands: "R", grip: [120, 250], angle: -40 },
+  headLift: 10, headTilt: -4, gaze: [-0.4, 0.6], eyeOpen: 1.3, eyeSize: 1.0, browAngle: 30, mouth: "shout",
+});
+// after passing through Akaza: frozen in the follow-through, back to back
+export const RD_PASS = P(RD_STAND, {
+  hip: [-30, 108], lean: -26, footL: [-220, 13], footR: [170, 13],
+  sword: { hands: "R", grip: [-200, 250], angle: -160 }, handL: [90, 290], elbowL: -1,
+  headLift: -10, gaze: [-1, 0], eyeOpen: 0.4, eyeSize: 1.0, browAngle: 30, mouth: "flat",
+});
+// glance back over the shoulder at the kneeling Akaza
+export const RD_LOOKBACK = P(RD_STAND, {
+  hip: [0, 168], lean: -2, sword: { hands: "R", grip: [-60, 230], angle: -120 },
+  headTurn: 0.75, headTilt: 6, gaze: [1, -0.1], eyeOpen: 1.1, eyeSize: 1.0, browAngle: 26, mouth: "smirk",
+});

@@ -24,7 +24,7 @@ Voices: original ElevenLabs library voices (no cloning of the official cast).
 
 Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Hero"; Akaza "Edward" (generated for L10 only, unused in the cut); Muzan "Silas - Weathered Villain". Model eleven_v4.
 
-## Shot list (≈30 shots, cut every 1.5–3 s)
+## Shot list (≈37 shots, cut every 1.5–3 s)
 | sc | shot | size | content |
 |---|---|---|---|
 | 01 Hook | 1 | ECU | Demon Rengoku's amber-red slit eyes open, ember glow |
@@ -45,21 +45,25 @@ Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Her
 | | 16 | CU | Akaza smiling, expecting the kill |
 | | 17 | MS | Rengoku spins, sword on Akaza's throat |
 | | 18 | CU | "Not while I'm still standing." |
-| 06 Rematch | 19 | MS | Akaza crouches, compass-needle stance glow |
-| | 20 | WS | Akaza dashes, Rengoku dodges (trail, speed lines) |
-| | 21 | CU | Fist meets blade, hit-stop, shockwave |
-| | 22 | MS | Rengoku slash lands on Akaza, sparks |
-| | 23 | CU | Akaza's arm regenerates, grin |
-| | 24 | WS | Rengoku original flame counterattack, black-orange flame arc |
-| | 25 | MS | Akaza blown back, ground cracks |
-| 07 Price | 26 | WS | Sunrise over the trees |
-| | 27 | MS | Rengoku carries Tanjiro to the tree line |
-| | 28 | CU | Sunlight touches his hand, faint smoke |
-| | 29 | MS | He lays Tanjiro down in the shade, steps back into shadow (music → piano) |
-| 08 Twist | 30 | CU | Tanjiro wakes |
-| | 31 | MS | Rengoku's gentle smile from the shade — "Tell my brother… I kept my promise." |
-| | 32 | WS | He walks into the dark forest |
-| | 33 | ECU | Two glowing eyes in the dark, then gone. End. |
+| 06 Rematch | 19 | ECU split | Split screen: Akaza's eyes above, Rengoku's black-sclera eyes below |
+| | 20 | WS crane | Camera cranes down as a ring of black fire ignites around them, blood moon |
+| | 21 | WS low | Akaza's air-punch barrage (cyan rings); Rengoku dissolves into black smoke |
+| | 22 | worm's eye | Rengoku drops from the sky, blade down, onto Akaza's raised guard |
+| | 23 | WS | Two-tone impact frame, hit-stop, the ground caves in |
+| | 24 | MS tracking | Akaza's uppercut throws Rengoku across the ring; he slides on one knee |
+| | 25 | CU dutch | The tear in his chest is stitched shut by black threads; a too-wide grin |
+| | 26 | MS low orbit | "Without holding back": he pulls the ring of fire into himself |
+| | 27 | WS | One pass, a slash across the screen, back to back; the cut lands late (two-tone) |
+| | 28 | CU | Akaza on his knees, delighted |
+| | 29 | MS low | Rengoku glances back under the blood moon |
+| 07 Price | 30 | WS | Sunrise over the trees |
+| | 31 | MS | Rengoku carries Tanjiro to the tree line |
+| | 32 | CU | Sunlight touches his hand, faint smoke |
+| | 33 | MS | He lays Tanjiro down in the shade, steps back into shadow (music → piano) |
+| 08 Twist | 34 | CU | Tanjiro wakes |
+| | 35 | MS | Rengoku's gentle smile from the shade — "Tell my brother… I kept my promise." |
+| | 36 | WS | He walks into the dark forest |
+| | 37 | ECU | Two glowing eyes in the dark, then gone. End. |
 
 On-screen label at start: "FAN-MADE ALTERNATE TIMELINE".
 Subtitle keywords colored: DEMON, MUZAN, KILL THE BOY, IMMORTAL, PROMISE.

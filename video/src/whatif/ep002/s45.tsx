@@ -74,7 +74,7 @@ export const Seq04: React.FC = () => {
         {mind && <Glow at={eyesOf(mzHead, 0.12)} size={0.9} color="#ff1030" opacity={iv(f, [MUZAN4, MUZAN4 + 6], [0, 0.8]) + pulse * 0.6} />}
         {mind && <Shockwave f={f} at={[mzHead[0] + 0.2, mzHead[1], mzHead[2] + 0.3]} t0={KILL4} size={5} color="#ff1a30" len={16} ground={false} />}
         {mind && <Shockwave f={f} at={[mzHead[0] + 0.2, mzHead[1], mzHead[2] + 0.3]} t0={BOY4} size={6} color="#ff1a30" len={18} ground={false} />}
-        <Glow at={eyesOf(rgHead)} size={0.22} color="#ff6a12" opacity={0.55} />
+        <Glow at={eyesOf(rgHead)} size={0.14} color="#ff6a12" opacity={0.4} />
         <DemonFlames f={f} x={R.x} z={R.z} h={R.h} amount={mind ? 0.35 : 0.5} />
       </Stage>
       <Flash f={f} at={KILL4} color="#ff0018" peak={0.4} len={8} />
@@ -184,7 +184,7 @@ export const Seq05: React.FC = () => {
         <Trail f={f} at={(t) => (t >= DASH5 && t <= STOP5 + 2 && rgDir5(t).dir === -1 ? bladeAt(rgX5(t), R.z, R.h, 1, rengoku5(t), 40, 280) : null)} len={6} c0="#3a0d04" c1="#ff7a1a" opacity={0.9} />
         <Sparks f={f} at={[blade[1][0], blade[1][1], 0.3]} t0={STOP5} n={10} color="#ffd08a" speed={1.6} />
         <Dust f={f} at={[1.4, 0, R.z]} t0={DASH5} n={12} spread={1} size={0.55} len={28} color="#7a7468" />
-        <Glow at={eyesOf(rgHead, face.dir === -1 ? -0.07 : 0.07)} size={0.22} color="#ff6a12" opacity={iv(f, [SPIN5 - 2, SPIN5 + 2, S5_LEN], [0.4, 1, 0.7])} />
+        <Glow at={eyesOf(rgHead, face.dir === -1 ? -0.07 : 0.07)} size={0.14} color="#ff6a12" opacity={0.6 * iv(f, [SPIN5 - 2, SPIN5 + 2, S5_LEN], [0.4, 1, 0.7])} />
         <Glow at={[akHead[0], akHead[1] - 0.25, akHead[2] + 0.1]} size={0.12} color="#ffffff" opacity={0} />
         <Embers3 f={f} at={[0, 0, 0]} w={5} h={3} n={24} amount={0.5} />
       </Stage>

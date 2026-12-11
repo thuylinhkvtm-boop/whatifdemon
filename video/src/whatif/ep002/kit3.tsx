@@ -82,7 +82,7 @@ export const DemonFlames: React.FC<{ f: number; x: number; z: number; h: number;
         const px = x + side * w * (1 - life * 0.45) + Math.sin(f * 0.15 + i) * 0.03;
         const py = 0.05 + rnd(i, 2) * h * 0.5 + life * h * 0.62;
         const s = (0.28 + rnd(i, 3) * 0.26) * (1 - life * 0.55);
-        const back = i % 3 !== 0;
+        const back = i % 3 !== 0 || py > h * 0.48; // flames in front stay below the chest so the face reads
         return (
           <React.Fragment key={i}>
             <sprite position={[px, py, z + (back ? -0.12 : 0.14)]} scale={[s, s * 1.7, 1]}>

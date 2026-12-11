@@ -32,7 +32,7 @@ export type RigSpec = {
   hand: { color: string; r: number; outline?: number };
   leg: { color: string; width: number; outline?: number; wraps?: string };
   foot: { color: string; outline?: number };
-  eye: { iris: string; ring?: string; pupil: "round" | "slit" | "none" };
+  eye: { iris: string; ring?: string; pupil: "round" | "slit" | "none"; sclera?: string; glint?: boolean; slitW?: number };
   brow: { color: string; width: number };
   mouthFangs?: boolean;
   sword?: { blade: string; edge: string; guard: string; guardShape: "square" | "round"; hilt: string; length: number };
@@ -296,19 +296,19 @@ const Eye: React.FC<{ spec: RigSpec; pose: Pose; side: -1 | 1; blink: boolean; t
   const sx = pose.eyeSize * far;
   const sy = pose.eyeSize * open;
   const ink = tinted(INK, tint);
-  const tiny = pose.eyeSize < 0.75;
+  const tiny = pose.eyeSize < 0.75 && !spec.eye.sclera;
   const g: P2 = [pose.gaze[0] * 8, pose.gaze[1] * 8];
   return (
     <group scale={[sx, sy, 1]}>
       <Disc p={[0, 0]} r={1} sx={28} sy={31} color={ink} z={0} />
-      <Disc p={[0, 0]} r={1} sx={23} sy={26} color={tinted("#ffffff", tint)} z={0.1} />
+      <Disc p={[0, 0]} r={1} sx={23} sy={26} color={tinted(spec.eye.sclera ?? "#ffffff", tint)} z={0.1} />
       {open > 0.2 && (
         <group position={[g[0], g[1], 0]}>
           {spec.eye.ring && !tiny && <Disc p={[0, -2]} r={18} color={tinted(spec.eye.ring, tint)} z={0.2} />}
           <Disc p={[0, -2]} r={tiny ? 8 : spec.eye.ring ? 12 : 16} color={tinted(spec.eye.iris, tint)} z={0.3} />
           {spec.eye.pupil === "round" && <Disc p={[0, -2]} r={tiny ? 3 : 6} color={ink} z={0.4} />}
-          {spec.eye.pupil === "slit" && <Disc p={[0, -2]} r={1} sx={3.5} sy={tiny ? 6 : 14} color={ink} z={0.4} />}
-          {!tiny && <Disc p={[-6, 6]} r={5} color={tinted("#ffffff", tint)} z={0.5} />}
+          {spec.eye.pupil === "slit" && <Disc p={[0, -2]} r={1} sx={spec.eye.slitW ?? 3.5} sy={tiny ? 6 : 14} color={ink} z={0.4} />}
+          {!tiny && spec.eye.glint !== false && <Disc p={[-6, 6]} r={5} color={tinted("#ffffff", tint)} z={0.5} />}
         </group>
       )}
     </group>

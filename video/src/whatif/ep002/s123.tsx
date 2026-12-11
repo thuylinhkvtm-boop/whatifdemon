@@ -58,7 +58,7 @@ export const Seq01: React.FC = () => {
         <Body spec={RENGOKU_DEMON} pose={rg} x={R.x} z={R.z} h={R.h} native={-1} blink={-1} />
         <TanjiroSit pose={TH_SLUMP} />
         <DemonFlames f={f} x={R.x} z={R.z} h={R.h} amount={iv(f, [0, BURST1 - 2, BURST1 + 4], [0.35, 0.45, 1.15])} w={0.5} />
-        <Glow at={eyes} size={0.32} color="#ff6a12" opacity={iv(f, [OPEN1, OPEN1 + 4, BURST1], [0, 1, 0.6]) + iv(f, [TURN1 + 2, TURN1 + 6, S1_LEN], [0, 0.9, 0.7])} />
+        <Glow at={eyes} size={0.15} color="#ff6a12" opacity={0.6 * (iv(f, [OPEN1, OPEN1 + 4, BURST1], [0, 1, 0.6]) + iv(f, [TURN1 + 2, TURN1 + 6, S1_LEN], [0, 0.9, 0.7]))} />
         <Shockwave f={f} at={[R.x, 0.05, R.z]} t0={BURST1} size={2.6} color="#ff6a12" len={18} air={false} />
         <Embers3 f={f} at={[R.x, 0, R.z]} w={2.4} h={3.2} n={44} amount={iv(f, [0, BURST1, BURST1 + 6], [0.5, 0.6, 1])} />
       </Stage>
@@ -220,7 +220,7 @@ export const Seq03: React.FC = () => {
         <Shockwave f={f} at={[R.x, 0.05, R.z]} t0={MULT} size={3.2} color="#ff4a2a" len={20} />
         <GroundCracks f={f} at={[R.x, 0, R.z]} t0={MULT} r={1.5} n={10} color="#1a0a06" glowColor="#ff3a1a" />
         <Dust f={f} at={[R.x, 0, R.z]} t0={MULT} n={18} spread={2} size={0.7} len={40} color="#6a6058" />
-        <Glow at={eyesOf(head)} size={0.3} color="#ff5a12" opacity={iv(f, [CHANGE, CHANGE + 3, S3_LEN], [0, 1, 0.75])} />
+        <Glow at={eyesOf(head)} size={0.15} color="#ff5a12" opacity={0.6 * iv(f, [CHANGE, CHANGE + 3, S3_LEN], [0, 1, 0.75])} />
         <Embers3 f={f} at={[R.x, 0, R.z]} w={1.6} h={3} n={36} amount={iv(f, [MULT, MULT + 8], [0.4, 1])} />
       </Stage>
       <SpeedLines f={f} amount={iv(f, [MULT, MULT + 1, MULT + 14], [0, 1, 0])} color="#ffd0c0" />

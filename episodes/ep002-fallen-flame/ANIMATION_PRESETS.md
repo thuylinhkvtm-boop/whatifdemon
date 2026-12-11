@@ -26,12 +26,22 @@ when it is flipped with `dir`.
 
 ## Action beat (scene 6)
 
-1. **Anticipation**: 10–20 beats of crouch or wind-up, compass ring (`Shockwave`, cyan) under the attacker.
-2. **Move**: 4–6 beats, afterimages at −2/−4/−6 beats with falling alpha, `SpeedLines`.
+Scene 6 was redesigned after review so it does not copy the V2.1 fight. V2.1 is a quality
+reference only: borrow its timing discipline, not its poses, set or shot order.
+
+1. **Anticipation**: 6–20 beats of wind-up (`AK_WINDUP`, `RD_DRAW`), or a stillness before the hit.
+2. **Move**: 3–6 beats; vanishes (`rgAlpha` to 0) and reappears instead of a plain dash. `SpeedLines`
+   in the move's direction (horizontal for a barrage, radial for a drop).
 3. **Hit-stop**: freeze the pose clock for 4 beats on contact (`af(f)` returns the hit beat).
-4. **Impact**: `impactFilter` (flash/invert for 3 beats), `ImpactBurst`, `Sparks`, `Shockwave`, SFX on the same beat.
-5. **Shake**: `shakeAfter([[beat, amount]])`, 0.05–0.07 for a clash, 0.10 for a body hit, 0.13 for the finisher.
-6. **Follow-through**: `Trail` on the blade, `SlashArc` drawn over 20–24 beats, `Debris` and `Dust` on landing.
+4. **Impact**: a two-tone frame for 3 beats (`twoToneFilter` + `TwoTone` from `arena6.tsx`),
+   `ImpactBurst`, `Sparks`, `Shockwave`, SFX on the same beat.
+5. **Shake**: `shakeAfter([[beat, amount]])`, 0.05 for a slide, 0.09 for a body hit, 0.14–0.15 for the big hits.
+6. **Follow-through**: `GroundCracks`, `Debris`, `Dust`; flame along the cut that fades over 40 beats.
+
+Shot ideas used in scene 6 v2: split screen of both pairs of eyes (`SplitSeam`), crane down as the
+`FlameRing` ignites, low wide for a barrage of `AirRings`, worm's-eye for a drop from the sky,
+camera tracking a body thrown across the set, dutch close-up for regeneration, low orbit while
+power is drawn in, one pass with a `ScreenSlash` and a cut that lands 11 beats later.
 
 Cut every 1.5–3 s (45–90 beats); the cut lands on the impact or one beat before it.
 
@@ -40,7 +50,11 @@ Cut every 1.5–3 s (45–90 beats); the cut lands on the impact or one beat bef
 - `DemonFlames` (kit3): dark normal-blend flame sprites with an additive orange core. `amount` 0.3 idle, 1.0 at a burst.
 - Transformation: cross-fade the human rig into the demon rig with `alpha` between two VO cues, red
   `FlameAlong` streams, `Aura` orange → `DemonFlames`, shockwave and `GroundCracks` on the power word.
-- Regeneration (`Wound6` in `s6.tsx`): a glowing tear overlay on the torso that closes over 26 beats. No blood.
+- Demon look (`RENGOKU_DEMON` in `rig/rengoku.tsx`): black mane with ember tips, ash skin with glowing
+  cracks, black sclera with slit amber eyes and no glint, black tattered cape with a fire hem. The
+  silhouette stays Rengoku's; the colours flip. `DEMON_V1` is the first, too-similar version.
+- Regeneration (`Wound6` in `s6.tsx`): a glowing tear on the torso stitched shut by black threads
+  over 20 beats. No blood.
 - Sun burn (scene 7): `Wisps` smoke and embers on the parts in sunlight, tint per part from `tintFor`.
 - Final eyes (`DarkEyes` in `s78.tsx`): two amber slit eyes on black, lids close over 5 beats.
 
