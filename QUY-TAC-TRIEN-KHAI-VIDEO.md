@@ -225,3 +225,19 @@
 ### 16.5 Thành phim ngắn hoàn chỉnh
 - Mỗi cảnh: hình (VFX) + giọng (đúng cảm xúc) + nhạc (đúng tâm trạng) + SFX (đúng hành động) cùng kể một nhịp.
 - Thứ tự QA âm thanh: nghe VO rõ trên điện thoại, không tiếng nào lấn VO, chuyển cảnh không hụt hay giật nhạc, master −14 LUFS và ≤ −1 dBTP.
+
+## 17. Outro signature và bộ đăng bài (EP002 vòng 4, 11/12/2026), áp dụng cho các tập sau
+### 17.1 Câu outro signature
+- Mọi tập kết bằng cùng một câu, cùng giọng narrator: *"Every story has another ending. This was… What If."*
+  (ElevenLabs v4: `[softly] Every story has another ending. [whispers] This was… What If.`). Giữ nguyên chữ để thành dấu ấn kênh.
+- Cảnh outro là một sequence riêng (`s9outro.tsx` ở EP002, khoảng 6 s), 2D thuần (SVG/HTML), render nhanh:
+  nền đen → một đốm lửa lớn dần trên chữ "story" → logo **WHAT IF…?** cháy lên đúng chữ "What If"
+  → dòng `EP.00N · <TÊN TẬP>` + "fan-made alternate timeline" → lửa tắt thành khói, tắt hẳn về đen.
+- Phụ đề cháy trên hình bỏ chữ "What If" (logo đã nói); file SRT vẫn giữ đủ câu.
+- Âm thanh: tiếng lửa bùng nhỏ khi lửa lớn, dây đàn swell dưới logo, tiếng xì khói khi tắt; nhạc nền của cảnh cuối chạy tới hết.
+- Đổi màu lửa/biểu tượng theo nhân vật chính của tập nếu cần, nhưng giữ bố cục và câu nói.
+### 17.2 Bàn giao bản đăng TikTok / YouTube Shorts
+- Video 1080×1920, 30 fps, H.264 High + AAC 48 kHz, −14 LUFS, đỉnh ≤ −1 dBTP, dưới 3 phút.
+- Thumbnail dọc 1080×1920 (Remotion still `…Thumb`): mặt nhân vật rõ, mắt không bị chữ che, tiêu đề hook 3 dòng ở phần trên, nhãn "fan-made".
+- `PUBLISHING.md` trong thư mục tập: tiêu đề, caption, hashtag cho từng nền tảng, ghi chú fan-made và nguồn âm thanh, cài đặt khi đăng
+  (bật nhãn nội dung AI nếu nền tảng hỏi). Không tự đăng video.

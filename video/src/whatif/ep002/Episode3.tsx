@@ -6,6 +6,7 @@ import { L1, L2, L3, L4, S1_LEN, S1_SFX, S2_LEN, S2_SFX, S3_LEN, S3_SFX, Seq01, 
 import { L5, L6, L7, L8, S4_LEN, S4_SFX, S5_LEN, S5_SFX, Seq04, Seq05 } from "./s45";
 import { L11, L9, S6_LEN, S6_SFX, Seq06 } from "./s6";
 import { L12, L13, L14, L15, S7_LEN, S7_SFX, S8_LEN, S8_SFX, Seq07, Seq08 } from "./s78";
+import { L16, S9_LEN, S9_SFX, Seq09 } from "./s9outro";
 
 // WHAT IF EP002 "The Fallen Flame" — What if Rengoku accepted Akaza's offer?
 // Fan-made alternate timeline. 1080×1920, 30 fps. Each sequence runs on its
@@ -22,6 +23,7 @@ export const SEQS3: SeqDef[] = [
   { id: "06", name: "06 rematch", len: S6_LEN, C: Seq06, vo: [[9, L9], [11, L11]], sfx: S6_SFX, amb: ["es/forest_night", 0.3] },
   { id: "07", name: "07 price of power", len: S7_LEN, C: Seq07, vo: [[12, L12]], sfx: S7_SFX, amb: ["es/es2_dawn", 0.4] },
   { id: "08", name: "08 final twist", len: S8_LEN, C: Seq08, vo: [[13, L13], [14, L14], [15, L15]], sfx: S8_SFX, amb: ["es/es2_dawn", 0.3] },
+  { id: "09", name: "09 signature outro", len: S9_LEN, C: Seq09, vo: [[16, L16]], sfx: S9_SFX, amb: ["es/es2_wind_grass", 0.12] },
 ];
 
 // music beds on the episode clock (beats): file, start, end, offset into the file (s), level
@@ -51,9 +53,11 @@ export const beatsOf = (only?: string) => pick(only).reduce((a, s) => a + s.len,
 const VO_GAIN: Record<number, number> = { 6: 1.6 };
 const HUSH = 0.4; // music beds under the voice
 const AMB_HUSH = 0.55; // ambience under the voice
+// the outro's "What If." is shown as the burning title, not as a caption
+const OUTRO_LINE = 16;
 const SFX_HUSH = 0.6; // effects under the voice (on top of their own cue levels)
 
-export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
+export const Episode3: React.FC<{ only?: string; captions?: boolean }> = ({ only, captions = true }) => {
   const { fps } = useVideoConfig();
   const fr = (beats: number) => Math.round((beats * fps) / B);
   const seqs = pick(only);
@@ -106,7 +110,7 @@ export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
           <Audio src={staticFile(`voice/ep002/L${String(line).padStart(2, "0")}.wav`)} volume={VO_GAIN[line] ?? 1} />
         </Sequence>
       ))}
-      <Captions3 lines={vo.map(({ line, at }) => ({ at, words: LINE3(line).words }))} top={() => "70%"} />
+      {captions && <Captions3 lines={vo.map(({ line, at }) => ({ at, words: LINE3(line).words.filter((w) => !(line === OUTRO_LINE && /^(what|if)/i.test(w.w))) }))} top={() => "70%"} />}
       {!only && <FanLabel until={2.6} />}
     </AbsoluteFill>
   );

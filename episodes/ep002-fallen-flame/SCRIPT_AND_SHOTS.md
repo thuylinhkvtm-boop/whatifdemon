@@ -1,6 +1,6 @@
 # EP002 — What If Rengoku Accepted Akaza's Offer? ("The Fallen Flame")
 
-Fan-made alternate timeline. 1080×1920, 30 fps, 60.0 s (1800 frames). American English.
+Fan-made alternate timeline. 1080×1920, 30 fps, 66.2 s (1986 frames). American English.
 Voices: original ElevenLabs library voices (no cloning of the official cast).
 
 ## Narration and dialogue (VO lines)
@@ -21,6 +21,7 @@ Voices: original ElevenLabs library voices (no cloning of the official cast).
 | L13 | Rengoku | [warmly] [trembling voice] Tell my brother… I kept my promise. | 08 |
 | L14 | Narrator | [softly] He didn't become a demon because he feared death. | 08 |
 | L15 | Narrator | [emotional] He became one because he refused to let anyone else die. | 08 |
+| L16 | Narrator | [softly] Every story has another ending. [whispers] This was… What If. | 09 (signature outro) |
 
 Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Hero"; Akaza "Edward" (generated for L10 only, unused in the cut); Muzan "Silas - Weathered Villain". Model eleven_v4 with audio tags (round 3, every scene). The tags set the emotion of each scene; they are not spoken and never appear in captions.
 
@@ -66,7 +67,10 @@ Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Her
 | | 34b | MCU | In the shade, Rengoku's burns still smoulder (smoke from his hand), the scar stays |
 | | 35 | MS | Rengoku's gentle smile from the shade — "Tell my brother… I kept my promise." |
 | | 36 | WS | He walks into the dark forest |
-| | 37 | ECU | Two glowing eyes in the dark, then gone. End. |
+| | 37 | ECU | Two glowing eyes in the dark, then gone. |
+| 09 Outro | 38 | — | Black. One ember grows into a small flame on "story", embers rise |
+| | 39 | — | "WHAT IF…?" burns in on "What If", then "EP.002 · THE FALLEN FLAME" and "fan-made alternate timeline"; the caption skips "What If" (the title says it) |
+| | 40 | — | The flame is snuffed out into smoke, fade to black. End. |
 
 On-screen label at start: "FAN-MADE ALTERNATE TIMELINE".
 Subtitle keywords colored: DEMON, MUZAN, KILL THE BOY, IMMORTAL, PROMISE.
@@ -90,3 +94,4 @@ Subtitle keywords colored: DEMON, MUZAN, KILL THE BOY, IMMORTAL, PROMISE.
 | 06 | Machina Soldier | fire ring, punches, landing boom + clang + debris, body blow, body fall, fireball, slash hit |
 | 07 | To Witness in Silence | sizzle on Akaza, his leap, swell at sunrise, footsteps, sizzle on Rengoku; dawn forest ambience |
 | 08 | unseenbloom (piano) | receding steps, horror stinger on the eyes, low growl as they close; dawn forest ambience |
+| 09 | piano continues to the end | low fire ignite as the flame grows, string swell under the title, steam hiss as the flame goes out; faint wind |

@@ -757,5 +757,61 @@
     3.96
    ]
   ]
+ },
+ "L16": {
+  "dur": 5.04,
+  "text": "Every story has another ending. This was… What If.",
+  "voice": "Mark Vale - Deep Storyteller",
+  "voice_id": "PXMcl9zGUnc9w7DofLWk",
+  "gen": "l68gTdNVD4AA3VLe7Y5s",
+  "model": "eleven_v4",
+  "trim_start": 0.0,
+  "words": [
+   [
+    "Every",
+    0.24,
+    0.48
+   ],
+   [
+    "story",
+    0.56,
+    1.04
+   ],
+   [
+    "has",
+    1.44,
+    1.6
+   ],
+   [
+    "another",
+    1.76,
+    1.92
+   ],
+   [
+    "ending.",
+    2.0,
+    2.68
+   ],
+   [
+    "This",
+    3.04,
+    3.2
+   ],
+   [
+    "was…",
+    3.28,
+    4.08
+   ],
+   [
+    "What",
+    4.2,
+    4.32
+   ],
+   [
+    "If.",
+    4.48,
+    5.04
+   ]
+  ]
  }
 }

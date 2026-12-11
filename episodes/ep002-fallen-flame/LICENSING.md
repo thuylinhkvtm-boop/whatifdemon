@@ -12,10 +12,12 @@ the tagged prompts are in `SCRIPT_AND_SHOTS.md`. Original library voices only, n
 
 | role | ElevenLabs voice | voice id | lines |
 |---|---|---|---|
-| Narrator | Mark Vale - Deep Storyteller | PXMcl9zGUnc9w7DofLWk | L01, L02, L04, L05, L07, L09, L11, L12, L14, L15 |
+| Narrator | Mark Vale - Deep Storyteller | PXMcl9zGUnc9w7DofLWk | L01, L02, L04, L05, L07, L09, L11, L12, L14, L15, L16 |
 | Rengoku | Clive - Inspiring and Determined Hero | dnHIANkC4u76O6OE22jT | L03, L08, L13 |
 | Muzan | Silas - Weathered Villain | WzVKtqQpTUUQ2JNx8YxI | L06 (+ two echo copies) |
 | Akaza | Edward - Loud, Confident and Cocky | zYcjlYFOd3taleS0gkk3 | L10 (recorded, not used in the cut) |
+
+Round 4 added the outro line L16 with the same narrator voice (same flow, two takes, 70 credits; take b, generation `l68gTdNVD4AA3VLe7Y5s`).
 
 Commercial use of ElevenLabs output follows the account's ElevenLabs plan terms.
 
@@ -39,7 +41,7 @@ Round 3 (one music track per scene, wider SFX palette). New files are cut by `vi
 | m_s7.wav | Music | edcbc97e-49a6-4646-9383-eed875208adc | To Witness in Silence — Erasmus Talbot | 24.5 → 31.7 s, scene 07 |
 | piano.wav | Music | 9dbe3e69-086b-402c-9efe-8be938d53175 | unseenbloom — Beyza | 0 → 19 s, scene 08 |
 | es2_heart_evil.wav | SFX | 44f4869f | Human, Heartbeat, Designed, Evil Heartbeat, Fat Bass | 0 → 6 s, scenes 01, 04 |
-| es2_strings.wav | SFX | c912245c | Musical, Stinger, Orchestral, Strings, Tension, Horror, Riser, Swell | whole, scene 01 |
+| es2_strings.wav | SFX | c912245c | Musical, Stinger, Orchestral, Strings, Tension, Horror, Riser, Swell | whole, scenes 01 and 09 |
 | es2_boom_deep.wav | SFX | 2f0a40ab | Designed, Boom, Cinematic, Deep, Boom, Impact | whole, scenes 01, 05 |
 | es2_whoosh_zoom.wav | SFX | ef3da4c3 | Swooshes, Whoosh, Fast, Close, Airy, Zoom 01 | whole, scenes 01, 06 |
 | es2_whispers.wav | SFX | 6d78213c | Voices, Whisper, Misc, Ghostly, Evil, Spirit, Haunted Ship 02 | 2 → 8 s, scenes 02, 04 |
@@ -53,7 +55,7 @@ Round 3 (one music track per scene, wider SFX palette). New files are cut by `vi
 | es2_katana.wav | SFX | a0e2095c | Weapons, Sword, Katana, Draw, Stop, Sheathe | whole, scene 05 |
 | es2_whoosh_air.wav | SFX | 558b9994 | Designed, Whoosh, Air, Passby, Fast | whole, scenes 05, 06 |
 | es2_bodyfall.wav | SFX | 4c6c238e | Fight, Bodyfall, Body Fall Ground, Impact 02 | 0 → 1.8 s, scenes 06, 07 |
-| es2_fireball3.wav / es2_fireball1.wav | SFX | 333716de / 23eaf70e | Fire, Whoosh, Flame, Fireball, Medium 03 / 01 | whole, scene 06 |
+| es2_fireball3.wav / es2_fireball1.wav | SFX | 333716de / 23eaf70e | Fire, Whoosh, Flame, Fireball, Medium 03 / 01 | whole, scene 06 (fireball3 also in 09) |
 | es2_slash_hit.wav | SFX | 3e408d2d | Weapons, Sword, Swipe, Body Hit, Slash | whole, scene 06 |
 | es2_slash_air.wav | SFX | b1ab6677 | Weapons, Sword, Slash, Swing In Air 02 | downloaded, not used |
 | es2_sizzle.wav | SFX | c32442c3 | Fire, Sizzle, Long, Burning, Dark Sizzling | 1 → 5 s, scene 07 (sun burns) |

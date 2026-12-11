@@ -1,7 +1,7 @@
 # WHAT IF EP002 — "The Fallen Flame"
 
 *What if Rengoku accepted Akaza's offer?* Fan-made alternate timeline. Not affiliated with
-the official Demon Slayer production. Vertical Short, 1080×1920, 30 fps, 60.0 s.
+the official Demon Slayer production. Vertical Short, 1080×1920, 30 fps, 66.2 s (1986 frames), with a signature outro.
 
 ## Where everything is
 
@@ -11,14 +11,15 @@ the official Demon Slayer production. Vertical Short, 1080×1920, 30 fps, 60.0 s
 | Licensing of every asset | `LICENSING.md` |
 | Subtitles (SRT, from the VO word timings) | `the_fallen_flame.en.srt` (rebuild: `python3 make_srt.py > the_fallen_flame.en.srt`) |
 | Animation presets (how the shots are built) | `ANIMATION_PRESETS.md` |
+| Publishing kit: titles, captions, hashtags, thumbnail | `PUBLISHING.md` (thumbnail: Remotion still `FallenFlameThumb`) |
 | Character sheet image | `cast_sheet.png` (Remotion still `CastSheet3`) |
-| Scene sources | `video/src/whatif/ep002/` (`s123.tsx`, `s45.tsx`, `s6.tsx`, `s78.tsx`, `Episode3.tsx`) |
+| Scene sources | `video/src/whatif/ep002/` (`s123.tsx`, `s45.tsx`, `s6.tsx`, `s78.tsx`, `s9outro.tsx`, `Thumb.tsx`, `Episode3.tsx`) |
 | Character rigs (layered, one part per layer) | `video/src/rig/rengoku.tsx` (human + demon), `video/src/rig/characters*.tsx` (Akaza, Tanjiro, Muzan) |
 | Poses | `video/src/whatif/ep002/poses3.ts` |
 | VO generator | `tts/make_ep002.py` → `video/public/voice/ep002/` (+ word timings `ep002_timing.json`) |
 | Render pipeline | `video/scripts/render_ep002.py` |
 
-Compositions: `FallenFlame` (whole episode) and `FallenFlameS1` … `FallenFlameS8` (one scene each, for review).
+Compositions: `FallenFlame` (whole episode) and `FallenFlameS1` … `FallenFlameS9` (one scene each, for review; the list follows `SEQS3`), and `FallenFlameThumb` (cover image).
 
 ## Before you render: the stock audio
 
@@ -35,6 +36,7 @@ cd video
 python3 scripts/render_ep002.py render out/ep002 --draft      # 540×960 draft, review this first
 python3 scripts/render_ep002.py render out/ep002_1080         # 1080×1920 final, only after the draft is approved
 python3 scripts/render_ep002.py master out/ep002_1080 out/the_fallen_flame_1080.mp4
+npx remotion still src/index.ts FallenFlameThumb out/the_fallen_flame_thumbnail.png   # cover image
 ```
 
 The render resumes per scene. On a 4-core cloud box with CPU rendering (`--gl=swangle`) the draft
