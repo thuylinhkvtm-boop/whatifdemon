@@ -2,7 +2,7 @@
 
 > **Chuẩn triển khai hiện hành:** [QUY-TAC-TRIEN-KHAI-VIDEO.md](QUY-TAC-TRIEN-KHAI-VIDEO.md) được rút ra từ bản nháp WHAT IF EP001 V2.1. Khi hai file nói khác nhau thì làm theo file đó.
 > File này là phần nền tảng: nguồn học, các skill, cấu trúc thư mục.
-> Mục "Giọng đọc" bên dưới ghi lại cách làm ở V1. Từ V2.1 làm theo mục 3 của file quy tắc: VoiceStudio, mỗi câu một file, kiểm bằng Whisper.
+> Bản nháp Tanjiro V2.1 (composition `WhatIfV2`) là benchmark cho mọi tập.
 > Lệnh render hiện hành là `python scripts/render_v2.py`, không gọi `npx remotion render` trực tiếp.
 
 Nguồn: https://www.youtube.com/watch?v=nkjOl_9gSwQ
@@ -42,16 +42,18 @@ Prompt phân tích ngược của tác giả: https://docs.google.com/document/d
 
 ```
 mau/           video mẫu của kênh muốn học (bỏ vào đây)
-phan-tich/     STYLE.md + ref/ (ảnh tham chiếu) do rea-video/watch tạo
+phan-tich/     STYLE.md do rea-video/watch tạo
 kich-ban/      kịch bản và phân cảnh (shot-director)
-video/         dự án Remotion + Three.js (src/scenes/ = từng cảnh)
-out/           file xuất: demo.mp4, ảnh chụp khung hình
+video/         dự án Remotion + Three.js (src/whatif/v2/ = tập V2.1, mỗi sequence một file sNN.tsx)
+deliverables/  báo cáo QA, phụ đề, giọng đọc của từng bản (v2.1 = benchmark)
+out/           file xuất (không đưa lên Git)
 ```
 
 Lệnh (chạy trong `video/`):
 - Xem trước: `npm run dev` (mở Remotion Studio)
-- Xuất MP4: `npx remotion render Demo ../out/demo.mp4 --gl=angle`
-- Chụp 1 khung hình để soi lỗi: `npx remotion still Demo ../out/f.png --frame=120 --gl=angle`
+- Render nháp 540p toàn tập V2.1: `python scripts/render_v2.py render ../out/v21 --draft`
+- Chụp nhiều khung hình để soi lỗi: `node scripts/frames.mjs WhatIfV2 ../out/frames.png 0.25 120 480 900`
+- Dải khung hình nhanh: `sh scripts/strip.sh WhatIfV2 ../out/strip.png 120 480 900`
 
 Quy tắc Remotion cho 3D: mọi chuyển động phải chạy theo `useCurrentFrame()`, không dùng `useFrame()`, nếu không video xuất ra sẽ bị nháy.
 
@@ -60,20 +62,11 @@ Quy tắc Remotion cho 3D: mọi chuyển động phải chạy theo `useCurrent
 Người que 2D trên nền 3D · Phim tài liệu kiểu Vox/Netflix (đồ họa chuyển động) · Giải thích kiến thức bằng khối 3D pixel
 (cắt cảnh theo nhịp trống) · Kể chuyện thị trấn kiểu Roblox · 3D tả thực kiểu Zack D. Films · Phim tài liệu 3D dài, điện ảnh, tông tối kiểu Fern
 
-## Giọng đọc (VieNeu-TTS v3 Turbo, chạy CPU)
+## Giọng đọc (chuẩn V2.1)
 
-- Môi trường: `tts/.venv` (đã `pip install vieneu`, model tự tải lần đầu từ Hugging Face).
-- Thử giọng: `tts/.venv/Scripts/python tts/voices_test.py "Hải Đăng,Thiện Minh"` → `tts/samples/`; chấm điểm bằng `python tts/score_voices.py` (Whisper nghe lại, tốc độ, độ trầm).
-- Tạo giọng cho kịch bản (mỗi dòng đánh số `1. ...` thành một file):
-  `tts/.venv/Scripts/python tts/make_voice.py kich-ban/what-if-tanjiro-hoa-quy.md video/public/voice/whatif "Hải Đăng"`
-- Canh phụ đề theo tiếng: `python tts/align.py kich-ban/what-if-tanjiro-hoa-quy.md video/public/voice/whatif video/src/whatif/timing.json`
-- Render demo: `cd video && npx remotion render WhatIfDemo ../out/whatif-demo.mp4 --gl=angle`
-- Phụ đề tiếng Việt dùng font Segoe UI Black (Arial Black thiếu dấu tiếng Việt).
-
-### Bản tiếng Anh
-
-- Kịch bản: `kich-ban/what-if-tanjiro-demon-en.md`. Giọng **Adam** (Whisper nhận là tiếng Anh 98,8%, trầm ~90 Hz), tăng nhịp 1.15×:
-  `tts/.venv/Scripts/python tts/make_voice.py kich-ban/what-if-tanjiro-demon-en.md video/public/voice/whatif-en Adam 1.15`
-- Thử/chấm giọng tiếng Anh: `voices_test.py "" en` rồi `python tts/score_voices.py en`.
-- Canh phụ đề: `python tts/align.py kich-ban/what-if-tanjiro-demon-en.md video/public/voice/whatif-en video/src/whatif/timing-en.json en`
-- Render: `cd video && npx remotion render WhatIfDemoEN ../out/whatif-demo-en.mp4 --gl=angle`
+- Làm theo mục 3 của [QUY-TAC-TRIEN-KHAI-VIDEO.md](QUY-TAC-TRIEN-KHAI-VIDEO.md): mỗi câu một file, kiểm bằng Whisper.
+- Kịch bản V2.1 (Script V3, tiếng Anh): `deliverables/v2/script_v3_en.txt`, bản đánh số `tts/script_v3_en_numbered.md`.
+- Tạo giọng voice 13 (VoiceStudio): `python tts/make_v13.py [số dòng...]`. Dự phòng Joel qua Vibi: `python tts/make_joel.py`.
+- Canh chữ: `python tts/align.py tts/script_v3_en_numbered.md video/public/voice/v13 video/src/whatif/timing_v13.json en`
+- Thử và chấm giọng mới: `tts/voices_test.py`, `tts/voice_samples_v2.py`, `tts/clone_test.py`, `tts/score_voices.py`. Giọng tiếng Việt: `tts/make_voice.py` (VieNeu-TTS v3 Turbo).
+- Tiếng động tự tổng hợp: `python video/scripts/make_sfx_v2.py`, `make_sfx_episode.py`, `make_sfx_train.py`.
