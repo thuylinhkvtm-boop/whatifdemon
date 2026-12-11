@@ -84,7 +84,7 @@ export const Seq04: React.FC = () => {
 };
 export const S4_SFX: Cue3[] = [
   { at: 0, file: "es/dark_drone", volume: 0.6 },
-  { at: RISE4, file: "es/es2_whispers", volume: 0.3 },
+  { at: RISE4, file: "es/es2_whispers", volume: 0.2 },
   { at: KILL4, file: "sfx/ring", volume: 0.3 },
   // the echo of "Kill the boy." inside his head
   { at: L6 + 8, file: "voice/ep002/L06", volume: 0.32, rate: 0.94 },
@@ -194,12 +194,12 @@ export const Seq05: React.FC = () => {
   );
 };
 export const S5_SFX: Cue3[] = [
-  { at: TURNB + 8, file: "es/es2_step_forest", volume: 0.35 },
+  { at: TURNB + 8, file: "es/es2_step_forest", volume: 0.75 },
   { at: WAKE5 + 10, file: "sfx/swoosh", volume: 0.2 },
   { at: RAISE5, file: "es/es2_katana", volume: 0.55 },
   { at: RAISE5 + 2, file: "es/heartbeat", volume: 0.45 },
   { at: SPIN5, file: "es/swing_a", volume: 0.6 },
   { at: DASH5, file: "es/es2_whoosh_air", volume: 0.45 },
   { at: STOP5, file: "sfx/ring", volume: 0.5 },
-  { at: STOP5, file: "es/es2_boom_deep", volume: 0.35 },
+  { at: STOP5, file: "es/es2_boom_deep", volume: 0.28 },
 ];

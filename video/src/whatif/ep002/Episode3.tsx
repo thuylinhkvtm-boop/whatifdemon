@@ -35,7 +35,7 @@ const total = SEQS3.reduce((a, s) => a + s.len, 0);
 // one Epidemic track per scene, cut to the scene (public/es/m_sN.wav starts
 // PRE beats before the scene); neighbours overlap by ~1 s and crossfade.
 const PRE = 15;
-const BED_VOL: Record<string, number> = { "01": 0.75, "02": 0.65, "03": 0.75, "04": 0.7, "05": 0.7, "06": 0.8, "07": 0.65 };
+const BED_VOL: Record<string, number> = { "01": 0.75, "02": 0.65, "03": 0.65, "04": 0.7, "05": 0.7, "06": 0.7, "07": 0.65 };
 const BEDS: Bed[] = [
   ...SEQS3.filter((s) => BED_VOL[s.id]).map((s) => {
     const a = beatOf(s.id);
@@ -47,7 +47,11 @@ const BEDS: Bed[] = [
 export const pick = (only?: string) => (only ? SEQS3.filter((s) => s.id === only) : SEQS3);
 export const beatsOf = (only?: string) => pick(only).reduce((a, s) => a + s.len, 0);
 
-const HUSH = 0.5; // beds under the voice
+// L06 is a cold whisper: it measures about 5 dB under the other lines, so lift it.
+const VO_GAIN: Record<number, number> = { 6: 1.6 };
+const HUSH = 0.4; // music beds under the voice
+const AMB_HUSH = 0.55; // ambience under the voice
+const SFX_HUSH = 0.6; // effects under the voice (on top of their own cue levels)
 
 export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
   const { fps } = useVideoConfig();
@@ -57,17 +61,22 @@ export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
   const len = beatsOf(only);
   const vo = seqs.flatMap((s, i) => s.vo.map(([line, b]) => ({ line, at: (seqStart(seqs, i) + b) / B })));
   const span = vo.map(({ line, at }) => [at, at + LINE3(line).duration]);
-  const duck = (sec: number) => (span.some(([a, b]) => sec > a - 0.2 && sec < b + 0.1) ? HUSH : 1);
+  // smooth duck: down over 0.15 s just before a line, back up over 0.3 s after it
+  const under = (sec: number) => Math.max(0, ...span.map(([a, b]) => Math.max(0, Math.min(1, (sec - (a - 0.2)) / 0.15, (b + 0.35 - sec) / 0.3))));
+  const duckTo = (level: number) => (sec: number) => 1 - (1 - level) * under(sec);
+  const duck = duckTo(HUSH);
+  const duckAmb = duckTo(AMB_HUSH);
+  const duckSfx = duckTo(SFX_HUSH);
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       {seqs.map((s, i) => (
         <Sequence key={s.id} from={fr(seqStart(seqs, i))} durationInFrames={fr(seqStart(seqs, i) + s.len) - fr(seqStart(seqs, i))} name={s.name}>
           <s.C />
-          <Sfx3 list={s.sfx} />
+          <Sfx3 list={s.sfx} gain={(f) => duckSfx((fr(seqStart(seqs, i)) + f) / fps)} />
           <Audio
             src={staticFile(`${s.amb[0]}.wav`)}
             loop
-            volume={(f) => s.amb[1] * duck((fr(seqStart(seqs, i)) + f) / fps) * interpolate(f, [0, 6, fr(s.len) - 6, fr(s.len)], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+            volume={(f) => s.amb[1] * duckAmb((fr(seqStart(seqs, i)) + f) / fps) * interpolate(f, [0, 6, fr(s.len) - 6, fr(s.len)], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
           />
         </Sequence>
       ))}
@@ -94,7 +103,7 @@ export const Episode3: React.FC<{ only?: string }> = ({ only }) => {
       })}
       {vo.map(({ line, at }) => (
         <Sequence key={line} from={Math.round(at * fps)} layout="none" name={`VO ${line}`}>
-          <Audio src={staticFile(`voice/ep002/L${String(line).padStart(2, "0")}.wav`)} />
+          <Audio src={staticFile(`voice/ep002/L${String(line).padStart(2, "0")}.wav`)} volume={VO_GAIN[line] ?? 1} />
         </Sequence>
       ))}
       <Captions3 lines={vo.map(({ line, at }) => ({ at, words: LINE3(line).words }))} top={() => "70%"} />

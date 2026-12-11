@@ -210,13 +210,16 @@
 ### 16.3 Nhạc nền: mỗi cảnh một bản Epidemic Sound
 - Chọn bản hợp tâm trạng từng cảnh, cắt đúng đoạn năng lượng phù hợp (xem phong bì RMS), từ 0,5 s trước cảnh đến 0,6 s sau cảnh, loudnorm −18 LUFS (`video/scripts/prep_es_round3.py`).
 - Hai bản liền nhau chồng khoảng 1 s và crossfade (fade vào 10 beat, fade ra 14 beat).
-- Mức nền 0,65–0,8; dưới VO tự hạ còn 0,5 (`HUSH`). VO phải cao hơn nhạc khoảng 8–10 dB.
+- Mức nền 0,65–0,75. Khi có VO: nhạc ×0,4, ambience ×0,55, SFX ×0,6, hạ mượt 0,15 s trước câu và trả lại trong 0,3 s sau câu.
+- Kiểm bằng số: trong dải tiếng nói 250 Hz–5 kHz, VO phải cao hơn phần còn lại ít nhất 6 dB ở mọi câu. Đo RMS toàn dải dễ sai vì tiếng bass của boom/heartbeat.
+- Câu thì thầm đo nhỏ hơn các câu khác thì nâng riêng câu đó (`VO_GAIN`), không nâng cả bè.
 
 ### 16.4 SFX: đa dạng, mỗi tiếng tối đa 2 cảnh
 - Không dùng một SFX cho quá nhiều cảnh: mỗi file tối đa 2 cảnh (trừ tiếng đấm lặp trong cùng một pha).
 - Ưu tiên tiếng thật của Epidemic Sound (katana, bước chân trên đất rừng, ngã xuống đất, xèo lửa, gầm, thì thầm, stinger); tiếng tự tổng hợp chỉ để lấp chỗ trống.
 - Ambience theo nơi chốn: rừng đêm, gió cỏ cho cảnh biến hình, phòng tối cho Muzan, rừng lúc bình minh cho cảnh 7–8 (đã có tiếng chim nên bỏ tiếng chim tổng hợp).
-- Mức gợi ý khi nằm dưới VO: đòn chính 0,5–0,65; whoosh 0,4–0,45; tiếng nhỏ (bước chân, khâu, xương) 0,15–0,35. Đòn lớn rơi vào khoảng nghỉ của VO thì có thể tới 0,8.
+- Cân theo độ lớn thật của file (đo LUFS), không theo đỉnh: file đã chuẩn đỉnh −3 dBFS vẫn có thể chênh nhau 20 dB (lửa lớn −11 LUFS, bước chân −31 LUFS). Mức cue thường 0,25–0,5 cho tiếng to, 0,6–0,75 cho tiếng nhỏ.
+- Nhiều tiếng to trùng một beat thì giảm từng tiếng; bản mix thô phải còn đỉnh dưới 0 dBFS trước khi master.
 - Giấy phép: ghi ID, tên bản, đoạn cắt và cảnh dùng vào `LICENSING.md`. `public/es/` không đưa lên Git; link tải có chữ ký không bao giờ ghi vào repo hay ghi chú.
 
 ### 16.5 Thành phim ngắn hoàn chỉnh

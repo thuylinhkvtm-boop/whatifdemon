@@ -69,12 +69,12 @@ export const Seq01: React.FC = () => {
   );
 };
 export const S1_SFX: Cue3[] = [
-  { at: 0, file: "es/es2_heart_evil", volume: 0.45 },
-  { at: OPEN1, file: "es/es2_strings", volume: 0.35 },
-  { at: BURST1, file: "es/fire_large", volume: 0.6 },
-  { at: BURST1, file: "es/es2_boom_deep", volume: 0.55 },
+  { at: 0, file: "es/es2_heart_evil", volume: 0.35 },
+  { at: OPEN1, file: "es/es2_strings", volume: 0.3 },
+  { at: BURST1, file: "es/fire_large", volume: 0.28 },
+  { at: BURST1, file: "es/es2_boom_deep", volume: 0.32 },
   { at: SHOCK1 - 3, file: "es/es2_whoosh_zoom", volume: 0.4 },
-  { at: TURN1, file: "sfx/flame", volume: 0.35 },
+  { at: TURN1, file: "sfx/flame", volume: 0.3 },
 ];
 
 // =====================================================================
@@ -231,12 +231,12 @@ export const Seq03: React.FC = () => {
   );
 };
 export const S3_SFX: Cue3[] = [
-  { at: ENGULF, file: "sfx/curse", volume: 0.5 },
-  { at: ENGULF + 10, file: "es/es2_bones", volume: 0.16 },
-  { at: Math.max(0, MULT - 104), file: "es/es2_riser", volume: 0.4 },
-  { at: WOUNDS, file: "sfx/regen", volume: 0.5 },
-  { at: MULT, file: "es/es2_boom_low", volume: 0.65 },
-  { at: MULT + 2, file: "es/es2_debris_stone", volume: 0.35 },
-  { at: FLAMES, file: "es/fire_short", volume: 0.55 },
+  { at: ENGULF, file: "sfx/curse", volume: 0.35 },
+  { at: ENGULF + 10, file: "es/es2_bones", volume: 0.35 },
+  { at: Math.max(0, MULT - 104), file: "es/es2_riser", volume: 0.35 },
+  { at: WOUNDS, file: "sfx/regen", volume: 0.4 },
+  { at: MULT, file: "es/es2_boom_low", volume: 0.42 },
+  { at: MULT + 2, file: "es/es2_debris_stone", volume: 0.26 },
+  { at: FLAMES, file: "es/fire_short", volume: 0.4 },
   { at: CHANGE, file: "es/braam", volume: 0.5 },
 ];

@@ -31,15 +31,21 @@ export const lineEnd3 = (n: number, at: number) => Math.round(at + LINE3(n).dura
 // ---------------- sound ----------------
 // file is a path under public/ without extension, e.g. "sfx/whoosh" or "es/braam"
 export type Cue3 = { at: number; file: string; volume: number; rate?: number };
-export const Sfx3: React.FC<{ list: Cue3[] }> = ({ list }) => {
+// `gain(frame)` (optional) is given the frame inside this list's parent sequence and
+// returns a multiplier, so the episode can duck effects under the voice.
+export const Sfx3: React.FC<{ list: Cue3[]; gain?: (frame: number) => number }> = ({ list, gain }) => {
   const { fps } = useVideoConfig();
   return (
     <>
-      {list.map((s, i) => (
-        <Sequence key={i} from={Math.round((s.at * fps) / B)} layout="none" name={`sfx ${s.file}`}>
-          <Audio src={staticFile(`${s.file}.wav`)} volume={s.volume} playbackRate={s.rate ?? 1} />
-        </Sequence>
-      ))}
+      {list.map((s, i) => {
+        const from = Math.round((s.at * fps) / B);
+        const voice = s.file.startsWith("voice/");
+        return (
+          <Sequence key={i} from={from} layout="none" name={`sfx ${s.file}`}>
+            <Audio src={staticFile(`${s.file}.wav`)} volume={(f) => s.volume * (gain && !voice ? gain(from + f) : 1)} playbackRate={s.rate ?? 1} />
+          </Sequence>
+        );
+      })}
     </>
   );
 };

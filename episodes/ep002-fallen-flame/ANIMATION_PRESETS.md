@@ -81,7 +81,10 @@ rig units, moves with the hip). No blood: burns, soot and stitches.
 - Music: one Epidemic Sound track per scene (`public/es/m_s1…m_s7`, piano for scene 8), cut by
   `video/scripts/prep_es_round3.py` to the scene plus 0.5 s before and 0.6 s after, −18 LUFS.
   Beds overlap the cut by about 1 s (fade in 10 beats, out 14). Levels 0.65–0.8 (`BED_VOL` in `Episode3.tsx`).
-- Ducking: beds and ambience drop to 0.5 (`HUSH`) under any VO line, so the voice sits 8–10 dB above the music.
+- Ducking under any VO line, with a smooth 0.15 s dip before the line and a 0.3 s recovery after it:
+  music beds × 0.4 (`HUSH`), ambience × 0.55 (`AMB_HUSH`), effects × 0.6 (`SFX_HUSH`, on top of each cue's own level).
+  Check: in the speech band (250 Hz–5 kHz) the voice sits 6–14 dB above everything else on every line.
+- L06 (Muzan's cold whisper) plays at 1.6× (`VO_GAIN`), because the whisper measures about 5 dB under the other lines.
 - SFX: each file in at most two scenes; levels 0.15–0.65 under VO, up to 0.8 for a hit in a VO gap.
 - Ambience by place: forest night (1, 2, 5, 6), grass wind (3), mind room (4), dawn forest (7, 8).
 - Master: two-pass loudnorm to −14 LUFS, −2 dBTP (`render_ep002.py master`); check ≤ −1 dBTP after AAC.

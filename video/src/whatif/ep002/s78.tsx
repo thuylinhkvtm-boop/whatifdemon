@@ -145,11 +145,11 @@ export const Seq07: React.FC = () => {
   );
 };
 export const S7_SFX: Cue3[] = [
-  { at: AKLIGHT, file: "es/es2_sizzle", volume: 0.4 },
+  { at: AKLIGHT, file: "es/es2_sizzle", volume: 0.6 },
   { at: AKRUN, file: "es/swing_b", volume: 0.45 },
   { at: SUN7, file: "sfx/swell", volume: 0.3 },
-  { at: WALK7, file: "es/es2_step_forest", volume: 0.3 },
-  { at: BURN7, file: "es/es2_sizzle", volume: 0.5 },
+  { at: WALK7, file: "es/es2_step_forest", volume: 0.65 },
+  { at: BURN7, file: "es/es2_sizzle", volume: 0.7 },
   { at: LAY7, file: "es/es2_bodyfall", volume: 0.2 },
 ];
 
