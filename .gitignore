@@ -21,3 +21,6 @@ out/
 /phan-tich/rea/*/video/
 /mau/*.mp4
 /backup/**/*.mp4
+
+# EP002: Epidemic Sound stock audio (licensed to the account holder, not redistributable; re-download by ID, see episodes/ep002-fallen-flame/LICENSING.md)
+/video/public/es/

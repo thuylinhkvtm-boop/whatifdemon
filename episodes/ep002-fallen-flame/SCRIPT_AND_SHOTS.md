@@ -15,14 +15,14 @@ Voices: original ElevenLabs library voices (no cloning of the official cast).
 | L07 | Narrator | But becoming a demon hadn't changed his promise. |
 | L08 | Rengoku | Not while I'm still standing. |
 | L09 | Narrator | Akaza finally had the immortal rival he always wanted. |
-| L10 | Akaza | Yes! Fight me forever, Kyojuro! *(added line, can be dropped)* |
+| ~~L10~~ | Akaza | ~~Yes! Fight me forever, Kyojuro!~~ *(dropped: the cut ran past 60 s; the voice was generated but is not used)* |
 | L11 | Narrator | But now, Rengoku could fight without holding back. |
 | L12 | Narrator | But when the sun rose, Rengoku realized the terrible price of his new power. |
 | L13 | Rengoku | Tell my brother… I kept my promise. |
 | L14 | Narrator | He didn't become a demon because he feared death. |
 | L15 | Narrator | He became one because he refused to let anyone else die. |
 
-Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Hero"; Akaza "Inferno - Arrogant Male Villain"; Muzan "Silas - Weathered Villain". Model eleven_v4.
+Voices: Narrator "Mark Vale - Deep Storyteller"; Rengoku "Clive - Determined Hero"; Akaza "Edward" (generated for L10 only, unused in the cut); Muzan "Silas - Weathered Villain". Model eleven_v4.
 
 ## Shot list (≈30 shots, cut every 1.5–3 s)
 | sc | shot | size | content |

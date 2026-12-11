@@ -196,7 +196,7 @@ export const RENGOKU_HUMAN: RigSpec = {
   eye: { iris: "#ffcf33", ring: "#e2321f", pupil: "none" },
   brow: { color: INK, width: 11 },
   sword: { blade: "#e2321f", edge: "#ffd9a8", guard: "#ff7a1f", guardShape: "round", hilt: "#e9e1c9", length: 266 },
-  sheath: { mouth: [-84, 34], angle: -148, length: 276, color: "#1e1e1e" },
+  sheath: { mouth: [-84, 34], angle: -148, length: 222, color: "#1e1e1e" },
 };
 
 export const RENGOKU_DEMON: RigSpec = {
